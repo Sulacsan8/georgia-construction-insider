@@ -5,8 +5,8 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "North Georgia",
-  title: "Thor Acquisition WC LLC — Kingston Technology Hub, Bartow County",
-  company: "Thor Acquisition WC LLC",
+  title: "Thor Equities (Thor Acquisition WC LLC) — Kingston Technology Hub, Bartow County",
+  company: "Thor Equities (Thor Acquisition WC LLC)",
   place: "Off State Route 293, Kingston, Bartow County",
   statline: "$1B value at build-out · 150 MW peak load · 350,000 sq ft",
   status: "DRI #4835 completed · city approval reported early November 2026 · completion targeted 2030",
@@ -17,9 +17,9 @@ INSIGHTS.push({
   alt: "Row of historic red brick commercial buildings, including the De Soto Hotel, facing the railroad tracks in downtown Kingston, Georgia",
   credit: "",
   related: ["story-kingston-technology-hub"],
-  dek: "The Kingston Technology Hub is a proposed 350,000-square-foot data center on approximately 559 acres off State Route 293 in Kingston, Bartow County. The state filing lists Thor Acquisition WC LLC of New York as developer, an estimated value at build-out of approximately $1 billion, a peak load of approximately 150 MW and completion in 2030.",
+  dek: "The Kingston Technology Hub is a proposed 350,000-square-foot data center on approximately 559 acres off State Route 293 in Kingston, Bartow County. The developer is Thor Equities, through its acquisition entity Thor Acquisition WC LLC of New York, which the state filing lists as developer, an estimated value at build-out of approximately $1 billion, a peak load of approximately 150 MW and completion in 2030.",
   facts: [
-    ["Developer (state filing)", "Thor Acquisition WC LLC, New York"],
+    ["Developer", "Thor Equities, through Thor Acquisition WC LLC of New York (developer on the state filing)"],
     ["Submitting government", "City of Kingston"],
     ["Value at build-out", "Approximately $1 billion (DRI estimate)"],
     ["Size", "One approximately 350,000 sq ft building on 559 acres (DRI)"],
@@ -31,7 +31,7 @@ INSIGHTS.push({
     ["State review", "DRI #4835; regional finding Sept. 29, 2026"]
   ],
   glance: [
-    ["Developer (state filing)", "Thor Acquisition WC LLC"],
+    ["Developer", "Thor Equities (Thor Acquisition WC LLC)"],
     ["Submitting government", "City of Kingston"],
     ["Action requested on DRI", "Rezoning"],
     ["Development type", "Technological Facility (Including Data Centers)"],
@@ -65,7 +65,7 @@ INSIGHTS.push({
       "<figure class=\"pi-fig\"><img src=\"/images/kingston-technology-hub.jpg\" alt=\"Kingston City Hall, a single-story red brick building, in Bartow County\" loading=\"lazy\"><figcaption class=\"caption\">Kingston City Hall.</figcaption></figure>"
     ]},
     { h: "Who is involved", body: [
-      "<ul><li><b>Developer on the state filing:</b> Thor Acquisition WC LLC of New York.</li><li><b>Property owner:</b> private individuals, listed on the filing as different from the developer.</li><li><b>Submitting government:</b> City of Kingston.</li><li><b>Power provider on the filing:</b> Municipal Electric Authority of Georgia (MEAG).</li><li><b>Water:</b> Bartow County Water Department.</li><li><b>Wastewater:</b> Bartow County Water Authority.</li><li><b>Regional reviewer:</b> listed in the state system as Coosa Valley RDC, the former name of the Northwest Georgia Regional Commission.</li></ul>",
+      "<ul><li><b>Developer:</b> Thor Equities, through its acquisition entity Thor Acquisition WC LLC of New York, the developer named on the state filing.</li><li><b>Property owner:</b> private individuals, listed on the filing as different from the developer.</li><li><b>Submitting government:</b> City of Kingston.</li><li><b>Power provider on the filing:</b> Municipal Electric Authority of Georgia (MEAG).</li><li><b>Water:</b> Bartow County Water Department.</li><li><b>Wastewater:</b> Bartow County Water Authority.</li><li><b>Regional reviewer:</b> listed in the state system as Coosa Valley RDC, the former name of the Northwest Georgia Regional Commission.</li></ul>",
       "Minutes of the city's Oct. 5, 2026 work session record a presentation by a \"Thor representative.\" No general contractor, design firm or tenant has been named in the records reviewed for this profile."
     ]},
     { h: "The money", body: [
