@@ -2,6 +2,7 @@
 // each carrying its own title, description and social-preview tags, plus sitemap.xml and robots.txt.
 import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync, readdirSync } from "node:fs";
 import { editions } from "../api/_newsletter-edition.js";
+import { publicInsightsJs } from "./insight-public.mjs";
 
 const SITE = "https://georgiaconstructioninsider.com";
 const OUT = "public";
@@ -117,8 +118,9 @@ for (const s of STORIES) {
 // public/insights.js (loaded by every page) and each profile gets its own page at /project-insights/<slug>.
 const insightFiles = readdirSync("insights").filter((f) => f.endsWith(".js")).sort();
 const insightJs = "var INSIGHTS=window.INSIGHTS=[];\n" + insightFiles.map((f) => readFileSync(`insights/${f}`, "utf8")).join("\n");
-write(`${OUT}/insights.js`, insightJs);
 const INSIGHTS = new Function("window", insightJs + "\nreturn INSIGHTS;")({});
+// Member and annual-only insights ship as teasers only; /api/insight serves the full text after a membership check.
+write(`${OUT}/insights.js`, publicInsightsJs(INSIGHTS));
 write(`${OUT}/project-insights.html`, page({
   path: "/project-insights",
   title: "Project Insights | Georgia Construction Insider",

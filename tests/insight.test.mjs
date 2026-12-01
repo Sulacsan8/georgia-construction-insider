@@ -13,7 +13,6 @@ const MEMBERS = {
   "none-token": { status: "none", plan: null },
   "monthly-token": { status: "active", plan: "monthly" },
   "annual-token": { status: "active", plan: "annual" },
-  "annual-trial-token": { status: "trialing", plan: "annual" },
   "annual-canceled-token": { status: "canceled", plan: "annual" },
   "norow-token": null,
 };
@@ -22,7 +21,7 @@ test("access rules for every member type", () => {
   const rows = { none: null, ...Object.fromEntries(Object.entries(MEMBERS).map(([k, v]) => [k.replace("-token", ""), v])) };
   const expect = {
     none: [true, false, false], monthly: [true, true, false], annual: [true, true, true],
-    "annual-trial": [true, true, true], "annual-canceled": [true, false, false], norow: [true, false, false],
+    "annual-canceled": [true, false, false], norow: [true, false, false],
   };
   for (const [who, [free, member, annual]] of Object.entries(expect)) {
     assert.equal(canRead("free", rows[who]), free, who + " free");
@@ -66,7 +65,7 @@ test("API returns full insights only to the right members", async () => {
 
     const cases = [
       ["none-token", 403, 403], ["norow-token", 403, 403], ["monthly-token", 200, 403],
-      ["annual-token", 200, 200], ["annual-trial-token", 200, 200], ["annual-canceled-token", 403, 403],
+      ["annual-token", 200, 200], ["annual-canceled-token", 403, 403],
     ];
     for (const [token, memberStatus, annualStatus] of cases) {
       res = await ask(member.slug, token);
@@ -84,5 +83,23 @@ test("API returns full insights only to the right members", async () => {
     assert.equal((await ask("no-such-insight")).status, 404);
   } finally {
     globalThis.fetch = originalFetch;
+  }
+});
+
+test("public insights.js carries teasers only for member and annual insights", async () => {
+  const { publicView, publicInsightsJs } = await import("../scripts/insight-public.mjs");
+  const js = publicInsightsJs(all);
+  const shipped = new Function("window", js + "\nreturn INSIGHTS;")({});
+  assert.equal(shipped.length, all.length);
+  for (const p of all) {
+    const v = shipped.find((x) => x.slug === p.slug);
+    if (p.access === "free") { assert.deepEqual(v, JSON.parse(JSON.stringify(p)), "free insight ships in full: " + p.slug); continue; }
+    assert.equal(v.partial, true, p.slug);
+    assert.deepEqual([v.facts, v.glance, v.timeline], [[], [], []], p.slug);
+    assert.equal(v.sections.length, 1, p.slug);
+    assert(v.sections[0].body.length <= (p.teaserParas || 2), p.slug);
+    for (const s of p.sections.slice(1)) for (const b of s.body) assert(!js.includes(JSON.stringify(b).slice(1, -1)), "locked text leaked: " + p.slug);
+    for (const t of p.timeline) assert(!js.includes(JSON.stringify(t[2]).slice(1, -1)), "timeline leaked: " + p.slug);
+    assert.deepEqual(publicView(p).title, p.title);
   }
 });

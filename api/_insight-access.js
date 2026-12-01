@@ -1,5 +1,5 @@
 // Who may read which Project Insight. Mirrors isMember and isAnnual in index.html.
-export const ACTIVE_STATUSES = ["active", "trialing", "past_due", "canceling"];
+export const ACTIVE_STATUSES = ["active", "past_due", "canceling"];
 
 export const isMember = (member) => !!member && ACTIVE_STATUSES.includes(member.status);
 
