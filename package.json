@@ -2,5 +2,5 @@
   "name": "georgia-construction-insider",
   "private": true,
   "type": "module",
-  "scripts": { "build": "node scripts/build-pages.mjs", "test": "node --test tests/newsletter.test.mjs" }
+  "scripts": { "build": "node scripts/build-pages.mjs", "test": "node --test tests/newsletter.test.mjs tests/insight.test.mjs" }
 }

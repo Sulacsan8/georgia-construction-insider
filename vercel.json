@@ -1,7 +1,8 @@
 {
-  "buildCommand": "node scripts/build-pages.mjs",
+  "buildCommand": "node --test tests/insight.test.mjs && node scripts/build-pages.mjs",
   "outputDirectory": "public",
   "cleanUrls": true,
   "trailingSlash": false,
-  "rewrites": [{ "source": "/((?!api/).*)", "destination": "/" }]
+  "rewrites": [{ "source": "/((?!api/).*)", "destination": "/" }],
+  "functions": { "api/insight.js": { "includeFiles": "insights/**" } }
 }
