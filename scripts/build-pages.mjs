@@ -3,10 +3,14 @@
 import { readFileSync, writeFileSync, mkdirSync, cpSync, rmSync, readdirSync } from "node:fs";
 import { editions } from "../api/_newsletter-edition.js";
 import { publicInsightsJs } from "./insight-public.mjs";
+import { publicSiteHtml } from "./story-public.mjs";
 
 const SITE = "https://georgiaconstructioninsider.com";
 const OUT = "public";
 const html = readFileSync("index.html", "utf8");
+// Every published page is a copy of index.html with story bodies cut to teasers and no Key Facts;
+// members get the full text from /api/story.
+const publicHtml = publicSiteHtml(html);
 
 // Pull a JS literal (array or object) out of index.html by its declaration, e.g. "const STORIES=".
 function literal(decl, close) {
@@ -39,8 +43,8 @@ function page({ path, title, description, image, type = "website", jsonLd, noind
     `<meta name="twitter:card" content="summary_large_image">`,
     jsonLd ? `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, "\\u003c")}</script>` : "",
   ].filter(Boolean).join("\n");
-  const out = html.replace(/<!--SEO-->[\s\S]*?<!--\/SEO-->/, `<!--SEO-->${tags}<!--/SEO-->`);
-  if (out === html && path !== "/") throw new Error("SEO block not found in index.html");
+  const out = publicHtml.replace(/<!--SEO-->[\s\S]*?<!--\/SEO-->/, `<!--SEO-->${tags}<!--/SEO-->`);
+  if (out === publicHtml && path !== "/") throw new Error("SEO block not found in index.html");
   return out;
 }
 
