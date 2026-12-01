@@ -98,7 +98,8 @@ test("public insights.js carries teasers only for member and annual insights", a
     assert.deepEqual([v.facts, v.glance, v.timeline], [[], [], []], p.slug);
     assert.equal(v.sections.length, 1, p.slug);
     assert(v.sections[0].body.length <= (p.teaserParas || 2), p.slug);
-    for (const s of p.sections.slice(1)) for (const b of s.body) assert(!js.includes(JSON.stringify(b).slice(1, -1)), "locked text leaked: " + p.slug);
+    const lockedText = p.sections.slice(1).flatMap((s) => [...(s.body || []), ...(s.sub || []).flatMap((x) => x.body || [])]);
+    for (const b of lockedText) assert(!js.includes(JSON.stringify(b).slice(1, -1)), "locked text leaked: " + p.slug);
     for (const t of p.timeline) assert(!js.includes(JSON.stringify(t[2]).slice(1, -1)), "timeline leaked: " + p.slug);
     assert.deepEqual(publicView(p).title, p.title);
   }
