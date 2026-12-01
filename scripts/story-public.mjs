@@ -10,7 +10,9 @@ const inlineJson = (v) => JSON.stringify(v).replace(/</g, "\\u003c");
 export function publicSiteHtml(html) {
   const { stories, facts } = parseSite(html);
   const shipped = stories.value.map((s) => ({ ...s, body: teaserOf(s), partial: true }));
-  const edits = [[stories.from, stories.to, inlineJson(shipped)], [facts.from, facts.to, "{}"]].sort((a, b) => b[0] - a[0]);
+  // Keep the same "[\n ... \n]" and "{\n}" shape so the output can be read back the same way as the source.
+  const storiesText = "[\n" + shipped.map(inlineJson).join(",\n") + "\n]";
+  const edits = [[stories.from, stories.to, storiesText], [facts.from, facts.to, "{\n}"]].sort((a, b) => b[0] - a[0]);
   let out = html;
   for (const [from, to, text] of edits) out = out.slice(0, from) + text + out.slice(to);
   return out;
