@@ -2269,7 +2269,7 @@ function dashboard(){
   const dateLine=m.current_period_end?`${ends?"Ends":"Renews"} ${fmtDate(m.current_period_end)}`:"";
   const stat=(l,v,n)=>`<div class="db-stat"><span>${l}</span><b>${v}</b><small>${n}</small></div>`;
   const joinCard=`<section class="db-card db-launch"><h2>You don't have an active membership</h2><p>Join to get premium Georgia construction coverage and full Project Tracker access.</p><a class="db-btn" href="/membership" data-go="membership">View membership plans</a></section>`;
-  const tracker=`<section class="db-card db-launch"><h2>Project Tracker Opens November 29</h2><p>Your membership includes tracker access from launch day.</p><div class="countdown" data-countdown data-target="2026-11-29T17:00:00Z"><div class="cd-boxes"><div><b data-cd="d">0</b><span>Days</span></div><div><b data-cd="h">00</b><span>Hours</span></div><div><b data-cd="m">00</b><span>Minutes</span></div><div><b data-cd="s">00</b><span>Seconds</span></div></div></div></section>`;
+  const tracker=`<section class="db-card db-launch"><h2>Project Tracker Is Live</h2><p>Your membership includes Project Tracker access.</p><a class="db-btn" href="/project-tracker" data-go="tracker">Open the Project Tracker</a></section>`;
   const tabs=[["overview","Overview"],["billing","Billing"],["account","Account"]];
   const panels={
     overview:`<div class="db-stats">${stat("Plan",plan?plan.name:"None",m.founding_member?"Founding Member":"&nbsp;")}${stat("Status",STATUS_TEXT[m.status]||esc(m.status),dateLine||"&nbsp;")}${stat("Next Newsletter",new Intl.DateTimeFormat("en-US",{timeZone:EDITION_TZ,month:"short",day:"numeric"}).format(nextEdition(new Date())),"Sunday at 12 p.m. ET")}</div><div class="db-grid">${active?tracker:joinCard}</div>`,
