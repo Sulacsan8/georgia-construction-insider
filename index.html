@@ -466,7 +466,7 @@ nav.main>a:hover,nav.main summary:hover{color:#cc050d}
 @media (max-width:480px){.brand{width:176px}.head-row{column-gap:10px}.util .pill{padding:7px 12px}}
 .filters{background:#f2f2f2;border:1px solid #d4d4d4;border-top:3px solid #cc050d;border-radius:10px;padding:16px;margin-bottom:14px}
 .launch{background:#000;background-image:linear-gradient(rgba(255,255,255,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.07) 1px,transparent 1px);background-size:32px 32px;color:#fff;border-radius:16px;border-top:5px solid #cc050d;padding:clamp(28px,5vw,60px) clamp(18px,4vw,48px);margin-top:28px;text-align:center}
-.tracker-notice{background:#fff5f5;border:1px solid #f2c4c6;border-left:5px solid #cc050d;border-radius:10px;padding:14px 18px;margin:0 0 18px;color:#1a1a1a}.tracker-notice strong{display:block;color:#cc050d;font-size:14px;letter-spacing:.04em;text-transform:uppercase;margin-bottom:4px}.tracker-notice p{margin:0;font-size:16px;line-height:1.5}
+.tracker-notice{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #e3e3e3;border-left:4px solid #cc050d;border-radius:10px;padding:20px 24px;margin:32px 0 28px;box-shadow:0 2px 10px rgba(0,0,0,.05);color:#1a1a1a}.tracker-notice .tn-icon{flex:0 0 28px;width:28px;height:28px;border-radius:50%;background:#cc050d;color:#fff;font:800 16px/28px Georgia,serif;text-align:center;margin-top:1px}.tracker-notice strong{display:block;color:#111;font-size:17px;font-weight:800;margin-bottom:6px}.tracker-notice p{margin:0;font-size:15.5px;line-height:1.6;color:#4a4a4a;max-width:70em}
 .launch-tag{display:inline-block;background:#cc050d;color:#fff;font-weight:700;font-size:15px;letter-spacing:.04em;text-transform:uppercase;padding:7px 16px;border-radius:99px}
 .launch h1{color:#fff;font-size:clamp(32px,4.8vw,56px);max-width:18em;margin:18px auto 14px}
 .launch-dek{font-size:clamp(17px,1.8vw,20px);max-width:44em;margin-inline:auto}
@@ -1911,7 +1911,7 @@ document.addEventListener("change",e=>{
   if(e.target.id==="i-sort"){state.isort=e.target.value;indRows()}
 });
 function tracker(){
-  return `<div class="wrap"><div class="tracker-notice" role="status"><strong>Service notice</strong><p>We are aware some users are experiencing issues with our Project Tracker. We are working on resolving this at the moment. This will be fixed by Saturday 5th December 2026. Sorry for the inconvenience.</p></div><section class="launch">
+  return `<div class="wrap"><div class="tracker-notice" role="status"><span class="tn-icon" aria-hidden="true">i</span><div><strong>Service Notice</strong><p>We are aware some users are experiencing issues with our Project Tracker. We are working on resolving this at the moment. This will be fixed by Saturday 5th December 2026. Sorry for the inconvenience.</p></div></div><section class="launch">
     <span class="launch-tag">Now Live</span>
     <h1>Know what Georgia is building before anyone else.</h1>
     <p class="launch-dek">The Georgia Project Tracker brings the state's biggest construction jobs together in one place. Find the work, see who's leading it, and follow it from proposal to completion.</p>
