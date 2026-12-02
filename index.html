@@ -1820,7 +1820,6 @@ function home(){
     <div><h2 class="bar-head">Top Construction Stories</h2><ol class="num-list">${tops.map(s=>`<li>${link(s,s.title)}</li>`).join("")}</ol></div>
   </section>
   <section class="module latest-news"><h2 class="bar-head">Latest News</h2>
-    <div class="ind-filter home-search"><label class="ind-search">${SEARCH_ICON}<span class="sr">Search all news</span><input id="h-q" type="search" placeholder="Search all Georgia construction news..."></label><button type="button" class="ind-go" data-hsearch>Search</button></div>
     <div class="news-grid">${more.slice(0,8).map(newsCard).join("")}</div>
     <div class="see-more"><a class="pill" href="/news" data-go="archives">View All Latest News →</a></div></section>
   <div class="home-end">${memberBox()}</div></div>`;
