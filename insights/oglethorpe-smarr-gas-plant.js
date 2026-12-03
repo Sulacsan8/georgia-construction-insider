@@ -12,11 +12,11 @@ INSIGHTS.push({
   status: "Under construction · commercial operation expected 2029",
   stage: "build",
   value: 3300,
-  updated: "2026-12-01",
+  updated: "2026-12-03",
   img: "/images/insights/oglethorpe-smarr-gas-plant.jpg",
   alt: "Illustrative aerial rendering of the Smarr Combined-Cycle plant, showing two power blocks with air-cooled condensers, white storage tanks and a pond, surrounded by forest",
   credit: "",
-  related: ["story-oglethorpe-smarr-usda-loan", "story-oglethorpe-power-new-generation-plans"],
+  related: ["story-oglethorpe-power-kiewit-tic-sundt-builders", "story-oglethorpe-smarr-usda-loan", "story-oglethorpe-power-new-generation-plans"],
   dek: "Oglethorpe Power is building a two-unit, 1,425-megawatt natural gas combined-cycle plant in Monroe County, with Kiewit subsidiary The Industrial Company (TIC) as engineering, procurement and construction partner. The U.S. Department of Agriculture committed a $3.3 billion loan in October 2026, the largest in the history of its Rural Utilities Service. Commercial operation is expected in 2029.",
   facts: [
     ["Owner", "Oglethorpe Power Corporation"],
@@ -56,6 +56,7 @@ INSIGHTS.push({
     ["May 7, 2026", "Groundbreaking", "Oglethorpe holds a ceremonial groundbreaking at the site."],
     ["Oct. 14, 2026", "$3.3 billion USDA loan", "Agriculture Secretary Brooke L. Rollins announces the loan during a visit to the construction site."],
     ["Nov. 12, 2026", "Quarterly report", "Oglethorpe reports approximately $893.9 million spent through Sept. 30, against a $3.3 billion budget, as GCI reported."],
+    ["Dec. 2, 2026", "Investor briefing", "Oglethorpe reports approximately $895 million spent through September, with deep foundations for the power blocks scheduled through the second quarter of 2027 and the plant planned to enter service in mid-2029. The same briefing says Oglethorpe is proceeding with TIC for its next combined-cycle plant, planned for 2033."],
     ["2029 (expected)", "Commercial operation", "Testing and commissioning lead to commercial operation."]
   ],
   sections: [
