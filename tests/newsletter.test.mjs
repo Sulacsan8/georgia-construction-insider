@@ -25,7 +25,7 @@ test("scheduled release, subscription access, account access and private payload
     return Response.json({ data: { status } }, { status: upstreamStatus });
   };
   try {
-    assert.equal(metadata.id,"003");assert.equal(metadata.releaseAt,"2026-11-29T17:00:00.000Z");
+    assert.equal(metadata.id,"004");assert.equal(metadata.releaseAt,"2026-12-06T17:00:00.000Z");
     const signedCookie = cookie();
     for (const headers of [{}, {cookie:signedCookie}, {authorization:"Bearer valid-test-session"}]) {
       const res=await GET(request(headers)), data=await res.json();
@@ -36,7 +36,7 @@ test("scheduled release, subscription access, account access and private payload
     const publicResponse=await GET(request()), publicData=await publicResponse.json();
     assert.equal(publicData.access,"subscribe");assert.equal(publicData.bodyHtml,undefined);assert.equal(publicData.teaserHtml,edition.teaserHtml);
     assert.deepEqual([...publicData.teaserHtml.matchAll(/<h2\b[^>]*>(.*?)<\/h2>/g)].map(match=>match[1]),["Today’s Brief"]);
-    assert(!publicData.teaserHtml.includes("Meta’s 175MW Georgia AI Campus"));
+    assert(!publicData.teaserHtml.includes("Google Announces $17 Billion Georgia Data Center Investment"));
     assert.equal(publicResponse.headers.get("cache-control"),"private, no-store");assert.equal(publicResponse.headers.get("vary"),"Cookie, Authorization");
     for (const headers of [{cookie:signedCookie},{authorization:"Bearer valid-test-session"}]) assert.equal((await (await GET(request(headers))).json()).bodyHtml,edition.bodyHtml);
     for (const headers of [{cookie:signedCookie+"x"},{cookie:"gci_newsletter_access=made.up"},{authorization:"Bearer expired"}]) assert.equal((await (await GET(request(headers))).json()).bodyHtml,undefined);
@@ -61,9 +61,10 @@ test("scheduled release, subscription access, account access and private payload
 
 test("static build includes metadata and route, but never the private newsletter HTML", () => {
   const marker="The campus plan includes vehicle assembly, paint and stamping facilities";
+  const marker004="<b>Google will invest $17 billion in a new Columbia County data center campus</b>";
   const marker003="CleanSpark’s latest update puts its <b>175MW Sandersville AI campus</b>";
   const marker002="<b>OpenAI’s Project Camellia</b> on November 17";
-  function walk(dir) { for(const entry of readdirSync(dir,{withFileTypes:true})) { const file=dir+"/"+entry.name;if(entry.isDirectory())walk(file);else if(/\.(html|js|json)$/.test(file)){const content=readFileSync(file,"utf8");assert(!content.includes(marker),file);assert(!content.includes(marker002),file);assert(!content.includes(marker003),file);assert(!content.includes('export const edition ='),file);} } }
+  function walk(dir) { for(const entry of readdirSync(dir,{withFileTypes:true})) { const file=dir+"/"+entry.name;if(entry.isDirectory())walk(file);else if(/\.(html|js|json)$/.test(file)){const content=readFileSync(file,"utf8");assert(!content.includes(marker),file);assert(!content.includes(marker002),file);assert(!content.includes(marker003),file);assert(!content.includes(marker004),file);assert(!content.includes('export const edition ='),file);} } }
   walk("public");
   for(const {metadata:item,edition:copy} of editions) {
     const page=readFileSync(`public${item.url}.html`,"utf8");assert(page.includes(`rel="canonical" href="https://georgiaconstructioninsider.com${item.url}"`));assert(page.includes(item.thumbnail));
@@ -79,7 +80,7 @@ test("the archive remains available independently of the newest release", async 
   let now=release-1;Date.now=()=>now;process.env.BEEHIIV_API_KEY="local-newsletter-test-key-only";
   const get=(id,headers={})=>GET(new Request(`https://site.invalid/api/newsletter?edition=${id}`,{headers}));
   try {
-    assert.deepEqual(editions.map(item=>item.metadata.id),["003","002","001"]);
+    assert.deepEqual(editions.map(item=>item.metadata.id),["004","003","002","001"]);
     for (const archived of editions.slice(1)) {
       const anonymous=await (await get(archived.metadata.id)).json();assert.equal(anonymous.access,"subscribe");assert.equal(anonymous.bodyHtml,undefined);
       assert.equal((await (await get(archived.metadata.id,{cookie:cookie()})).json()).bodyHtml,archived.edition.bodyHtml);
@@ -87,7 +88,7 @@ test("the archive remains available independently of the newest release", async 
     const previous=editions.find(item=>item.metadata.id==="001");
     assert.equal((await (await get("001")).json()).access,"subscribe");
     assert.equal((await (await get("001",{cookie:cookie()})).json()).bodyHtml,previous.edition.bodyHtml);
-    assert.equal((await (await GET(new Request("https://site.invalid/api/newsletter"))).json()).id,"003");
+    assert.equal((await (await GET(new Request("https://site.invalid/api/newsletter"))).json()).id,"004");
     now=Date.parse(previous.metadata.releaseAt)-1;
     for(const headers of [{},{cookie:cookie()},{authorization:"Bearer local-reader-token"}]) {
       const data=await (await get("001",headers)).json();assert.equal(data.access,"scheduled");assert.equal(data.teaserHtml,undefined);assert.equal(data.bodyHtml,undefined);
