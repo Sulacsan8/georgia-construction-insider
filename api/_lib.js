@@ -66,7 +66,7 @@ export async function stripe(method, path, params) {
 }
 
 // Sends a transactional email through Resend from the site's verified domain.
-export async function sendEmail({ to, subject, html }) {
+export async function sendEmail({ to, subject, html, replyTo }) {
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${setting("RESEND_API_KEY")}`, "Content-Type": "application/json" },
@@ -75,6 +75,7 @@ export async function sendEmail({ to, subject, html }) {
       to: [to],
       subject,
       html,
+      reply_to: replyTo || undefined,
     }),
   });
   if (!res.ok) throw new Error(`Resend error ${res.status}: ${await res.text()}`);

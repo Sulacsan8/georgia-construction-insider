@@ -2252,22 +2252,21 @@ function refunds(){return legalPage("Refund Policy",`This policy explains how re
   ["Price Changes and Promotions",`<p>We will give notice before changing a recurring price. Promotional terms apply as stated in each offer. Founding member pricing continues for as long as your annual membership stays active without interruption.</p>`],
   ["Your Legal Rights",`<p>Nothing in this policy limits rights you have under laws that cannot be waived.</p>`]
 ])}
-const FORM_ENDPOINT="https://formsubmit.co/ajax/georgiaconstructioninsider@gmail.com";
+const FORM_ENDPOINT="/api/contact";
 async function sendForm(form){
   const note=form.querySelector(".sub-note"),btn=form.querySelector('button[type="submit"]'),label=btn.textContent;
   if(form.querySelector('[name="_honey"]').value)return;
-  const data={_subject:"GCI website: "+form.dataset.mail,_template:"table"};
+  const data={form:form.dataset.mail,fields:{}};
   form.querySelectorAll("input,select,textarea").forEach(el=>{
     if(el.name==="_honey"||!el.value)return;
-    data[el.labels[0].firstChild.textContent.replace("*","").trim()]=el.value;
-    if(el.type==="email")data._replyto=el.value;
+    data.fields[el.labels[0].firstChild.textContent.replace("*","").trim()]=el.value;
+    if(el.type==="email")data.replyTo=el.value;
   });
   btn.disabled=true;btn.textContent="Sending...";
   try{
     const res=await fetch(FORM_ENDPOINT,{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)});
     const out=await res.json();
-    if(/activat/i.test(out.message||"")){note.dataset.state="done";note.textContent="Form not activated yet: check the site owner's inbox and junk folder for the FormSubmit activation email.";btn.disabled=false;btn.textContent=label;return}
-    if(!res.ok||String(out.success)!=="true")throw new Error("send failed");
+    if(!res.ok||out.ok!==true)throw new Error("send failed");
     form.style.minHeight=form.offsetHeight+"px";form.classList.add("sent");
     form.innerHTML=`<div class="sent-panel" role="status"><svg class="sent-tick" viewBox="0 0 52 52" aria-hidden="true"><circle cx="26" cy="26" r="24"/><path d="M15 27l7.5 7.5L38 19"/></svg><h3>Message Sent</h3><p>Thanks for contacting us, our team will be contacting you soon.</p></div>`;
     return;
