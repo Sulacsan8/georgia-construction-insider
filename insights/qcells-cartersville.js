@@ -1,7 +1,8 @@
 INSIGHTS.push({
   slug: "qcells-cartersville",
   order: 8,
-  access: "member",
+  access: "annual",
+  teaserParas: 2,
   sector: "Energy & Solar",
   region: "North Georgia",
   title: "Qcells — Cartersville Solar Manufacturing Complex",
