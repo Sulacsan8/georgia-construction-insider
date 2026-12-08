@@ -14,7 +14,7 @@ INSIGHTS.push({
   value: 77.8,
   updated: "2026-12-08",
   img: "/images/insights/sr25-savannah-river-bridges.jpg",
-  alt: "The old Houlihan swing bridge on SR 25 over the Savannah River, turned open, the span the new bridges replaced",
+  alt: "Aerial view of the new high level SR 25 bridge crossing the river and marsh near Savannah",
   credit: "",
   related: ["story-savannah-sr25-bridges-top-10"],
   dek: "The Georgia Department of Transportation's $77.8 million design build project replaced two roughly 100 year old SR 25 bridges near Savannah, including the Houlihan Bridge, Georgia's last operating swing span. Scott Bridge Company built the new high level fixed spans and Michael Baker International designed them. The project finished on February 3, 2026, and was ranked ninth among the top 10 bridge projects of 2026.",
