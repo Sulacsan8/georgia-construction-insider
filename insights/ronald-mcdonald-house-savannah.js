@@ -14,7 +14,7 @@ INSIGHTS.push({
   value: 12,
   updated: "2026-12-11",
   img: "/images/insights/ronald-mcdonald-house-savannah.jpg",
-  alt: "A Ronald McDonald House in Indianapolis, shown as an example; no image of the new Savannah house has been released",
+  alt: "West Construction and Ronald McDonald House Charities of the Coastal Empire team at the December 10, 2026 groundbreaking in Savannah",
   credit: "",
   related: ["story-ronald-mcdonald-house-savannah-groundbreaking"],
   dek: "Ronald McDonald House Charities of the Coastal Empire broke ground on December 10, 2026, on a new three story house on the Memorial Health campus in Savannah. West Construction Company is building it. The house more than doubles the charity's family rooms, from 13 to 32, and is expected to open in early 2028.",

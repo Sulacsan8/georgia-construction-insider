@@ -14,7 +14,7 @@ INSIGHTS.push({
   value: 23,
   updated: "2026-12-11",
   img: "/images/insights/garden-city-elementary-renovation.jpg",
-  alt: "Garden City Hall in Garden City, Georgia, the Chatham County city where Garden City Elementary School is being renovated",
+  alt: "Front entrance of Garden City Elementary School in Garden City, Chatham County",
   credit: "",
   related: ["story-garden-city-elementary-tq-constructors"],
   dek: "The Savannah-Chatham County Public School System has hired TQ Constructors, Inc. of Metter as construction manager at risk to renovate Garden City Elementary School under a $23,091,525 guaranteed maximum price. The ESPLOST funded work runs through May 2029, with students staying on campus in temporary classrooms.",
