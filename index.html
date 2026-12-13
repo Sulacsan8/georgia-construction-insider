@@ -482,6 +482,29 @@ nav.main>a:hover,nav.main summary:hover{color:#cc050d}
 .launch-note{margin:10px 0 0;color:#ddd;font-size:13px}
 .wrap>.launch:last-child{margin-bottom:56px}
 .peek-wrap{position:relative;overflow:hidden;border-radius:12px}
+.tk-table{width:100%;border-collapse:collapse;font-size:15px;min-width:860px;background:#fff}
+.tk-table th{text-align:left;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:#444;padding:12px 14px;border-bottom:2px solid #000;background:#fafafa;white-space:nowrap}
+.tk-table td{padding:13px 14px;border-bottom:1px solid #e6e6e6;vertical-align:top;line-height:1.35}
+.tk-table tbody tr:hover td{background:#fafafa}
+.tk-table th.val,.tk-table td.val{text-align:right;white-space:nowrap}.tk-table td.val{font-weight:700}
+.tk-proj a{font-weight:700;color:#000;text-decoration:none}.tk-proj a:hover{color:#cc050d;text-decoration:underline}
+.tk-proj span,.tk-sub{display:block;font-size:13px;color:#666;margin-top:3px}
+.tk-upd{white-space:nowrap;color:#555;font-size:14px}
+.tk-lock{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;color:#cc050d;white-space:nowrap}
+.stage.st-build{background:#cc050d;color:#fff}
+.tk-empty{text-align:center;color:#555;padding:28px 14px!important}
+.tk-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
+.tk-stats div{background:#000;color:#fff;border-radius:12px;border-top:4px solid #cc050d;padding:16px 20px}
+.tk-stats b{display:block;font-size:clamp(22px,3vw,34px);font-weight:900;line-height:1.1}
+.tk-stats span{font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:#cfcfcf;font-weight:600}
+.tk-note{background:#fff5f5;border:1px solid #f2c4c6;border-left:5px solid #cc050d;border-radius:10px;padding:12px 16px;margin:18px 0 0;font-size:15.5px}
+.tk-note a{color:#cc050d;font-weight:700}
+.tk-peek-mod{margin-top:28px}
+@media (max-width:700px){.tk-table{min-width:0}.tk-table thead{display:none}.tk-table tr{display:block;border-bottom:1px solid #e6e6e6;padding:8px 0}
+.tk-table td{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;border:0;padding:5px 14px;text-align:right}
+.tk-table td::before{content:attr(data-l);font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#777;font-weight:700;text-align:left;flex:none;padding-top:2px}
+.tk-table td.tk-proj{display:block;text-align:left;padding-top:8px}.tk-table td.tk-proj::before{content:none}
+.tk-stats{gap:8px}.tk-stats div{padding:12px 12px}.tk-stats span{font-size:11px}}
 .peek{filter:blur(5px);user-select:none;pointer-events:none}
 .peek-tag{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#000;color:#fff;font-weight:700;padding:11px 20px;border-radius:99px;white-space:nowrap}
 .launch-offers{margin-top:24px}
@@ -1978,7 +2001,7 @@ const trackable=STORIES.filter(s=>s.status);
 const trackRow=s=>`<tr><td>${link(s,short(s))}</td><td>${s.where}</td><td>${s.who}</td><td class="val">${s.valueLabel}</td><td><span class="stage st-${s.st}">${s.status}</span></td></tr>`;
 const pastRow=s=>`<article class="past">${link(s,`<div class="row mono"><span class="cat">${s.sector}</span><span>${s.date}</span><span>${s.region}</span></div><h3>${s.title}</h3><p>${s.dek}</p>`)}</article>`;
 const inTopic=(s,t)=>t==="All"||TOPICS[t].includes(s.sector);
-const state={dtab:"overview",db:"loading",member:null,memberAt:0,dbMsg:"",authMode:"signin",authNote:"",topic:"All",region:"All",nq:"",nreg:"All",nsort:"new",nlimit:24,iq:"",ireg:"All",isort:"new",ilimit:12,pq:"",psort:"featured",pind:"All",preg:"All",pacc:"All",piAsGuest:false,q:"",tSector:"All",tRegion:"All",desc:true};
+const state={dtab:"overview",db:"loading",member:null,memberAt:0,dbMsg:"",authMode:"signin",authNote:"",topic:"All",region:"All",nq:"",nreg:"All",nsort:"new",nlimit:24,iq:"",ireg:"All",isort:"new",ilimit:12,pq:"",psort:"featured",pind:"All",preg:"All",pacc:"All",piAsGuest:false,q:"",tSector:"All",tRegion:"All",desc:true,tq:"",tsort:"value",tsec:"All",treg:"All",tstg:"All"};
 
 function home(){
   // Lead = the newest story with a real photo (stories whose image is a logo carry logo:true and are skipped).
@@ -2081,19 +2104,72 @@ document.addEventListener("change",e=>{
   if(e.target.id==="i-region"){state.ireg=e.target.value;state.ilimit=IND_PAGE;indRows()}
   if(e.target.id==="i-sort"){state.isort=e.target.value;indRows()}
 });
+// Project Tracker: one row per Project Insight. Annual members see everything. Monthly members see every
+// project, but annual-only rows hide the lead company and value. Guests get a blurred preview and the sign-up.
+// On preview hosts, ?as=guest|monthly|annual picks the view for testing (default annual).
+const TK_AS=new URLSearchParams(location.search).get("as");
+const TK_STAGES=["Planning","Approved","Under Construction","Complete"];
+const TK_CLS={"Planning":"st-plan","Approved":"st-next","Under Construction":"st-build","Complete":"st-go"};
+const tkStage=p=>{const s=String(p.status||"").split(" · ")[0];
+  if(/^(operat|open\b|construction complete|completed)/i.test(s))return "Complete";
+  if(p.stage==="build"||p.stage==="go")return "Under Construction";
+  if(p.stage==="next"||/approved|awarded|agreement|dedicated|rezoned/i.test(s))return "Approved";
+  return "Planning"};
+const tkVal=v=>!v?"Not disclosed":v>=1000?"$"+(+(v/1000).toFixed(v%1000?1:0))+"B":"$"+(+(+v).toFixed(1))+"M";
+const tkCo=p=>String(p.company||"").replace(/\s*\([^)]*\)/g,"");
+const tkLoc=p=>String(p.place||"").split(",").map(x=>x.trim()).filter(Boolean).slice(-2).join(", ");
+const tkDate=iso=>iso?new Intl.DateTimeFormat("en-US",{month:"short",day:"numeric",year:"numeric"}).format(new Date(iso+"T12:00:00")):"";
+const tkView=()=>piPreview()?(["guest","monthly","annual"].includes(TK_AS)?TK_AS:"annual"):isAnnual(state.member)?"annual":isMember(state.member)?"monthly":"guest";
+const TK_HEAD=`<thead><tr><th>Project</th><th>Lead Company</th><th>Location</th><th class="val">Value</th><th>Stage</th><th>Updated</th></tr></thead>`;
+const tkRow=(p,view)=>{const lock=view!=="annual"&&p.access==="annual",L=`<span class="tk-lock">${ICON_LOCK} Annual members</span>`,st=tkStage(p);
+  return `<tr><td class="tk-proj"><a href="/project-insights/${p.slug}" data-go="pi-${p.slug}">${p.title}</a><span>${p.sector}</span></td><td data-l="Lead Company">${lock?L:esc(tkCo(p))}</td><td data-l="Location"><div>${esc(tkLoc(p))}<span class="tk-sub">${p.region}</span></div></td><td data-l="Value" class="val">${lock?L:tkVal(p.value)}</td><td data-l="Stage"><span class="stage ${TK_CLS[st]}">${st}</span></td><td data-l="Updated" class="tk-upd">${tkDate(p.updated)}</td></tr>`};
+const tkSort=(list,k)=>k==="new"?list.sort((a,b)=>String(b.updated).localeCompare(String(a.updated))):k==="az"?list.sort((a,b)=>a.title.localeCompare(b.title)):list.sort((a,b)=>(b.value||0)-(a.value||0));
+function tkRows(){
+  const body=document.getElementById("tk-body");if(!body)return;
+  const q=state.tq.trim().toLowerCase(),view=tkView();
+  const list=tkSort(INSIGHTS.filter(p=>(state.tsec==="All"||p.sector===state.tsec)&&(state.treg==="All"||p.region===state.treg)&&(state.tstg==="All"||tkStage(p)===state.tstg)&&(!q||[p.title,p.company,p.place,p.sector,p.region,p.status].join(" ").toLowerCase().includes(q))),state.tsort);
+  body.innerHTML=list.length?list.map(p=>tkRow(p,view)).join(""):`<tr><td colspan="6" class="tk-empty">No projects match. Clear the filters or try another search.</td></tr>`;
+  document.getElementById("tk-count").textContent=`Showing ${list.length} of ${INSIGHTS.length} projects`;
+}
 function tracker(){
-  return `<div class="wrap"><section class="launch">
+  const view=tkView(),opt=(v,l,cur)=>`<option value="${esc(v)}"${v===cur?" selected":""}>${esc(l)}</option>`;
+  const band=`<section class="pi-band"><div><span class="pi-band-tag">New · Project Insights</span><h2>Go inside Georgia's biggest builds.</h2><p>In-depth profiles of ${INSIGHTS.length} major Georgia projects: investment, timelines and phases, the companies behind each build, incentives and status.</p></div>
+    <a class="pi-band-btn" href="/project-insights" data-go="insights">Explore Project Insights →</a></section>`;
+  if(view==="guest"){
+    const peek=tkSort([...INSIGHTS],"value").slice(0,8).map(p=>tkRow(p,"annual")).join("");
+    return `<div class="wrap"><section class="launch">
     <span class="launch-tag">Now Live</span>
     <h1>Know what Georgia is building before anyone else.</h1>
     <p class="launch-dek">The Georgia Project Tracker brings the state's biggest construction jobs together in one place. Find the work, see who's leading it, and follow it from proposal to completion.</p>
     <div class="launch-form launch-join"><p>Full Project Tracker access is exclusive to annual members.</p>
       <button type="button" class="launch-btn" data-plan="annual">Sign Up as an Annual Member →</button><p class="launch-status" role="status"></p>
-      <p class="launch-note">$109.99/year · Limited Time Offer</p></div>
+      <p class="launch-note">$109.99/year · Limited Time Offer</p><p class="launch-note">Already a member? <a href="/sign-in" data-go="signin">Sign in</a></p></div>
   </section>
-  <section class="pi-band"><div><span class="pi-band-tag">New · Project Insights</span><h2>Go inside Georgia's biggest builds.</h2><p>In-depth profiles of ${INSIGHTS.length} major Georgia projects: investment, timelines and phases, the companies behind each build, incentives and status.</p></div>
-    <a class="pi-band-btn" href="/project-insights" data-go="insights">Explore Project Insights →</a></section>
-  <section class="pi-band-grid"><div class="pi-grid-cards">${piSorted().slice(0,3).map(piCard).join("")}</div></section></div>`;
+  <section class="module tk-peek-mod"><div class="mod-head"><h2>A Look Inside the Tracker</h2></div>
+    <div class="peek-wrap"><div class="table-scroll peek" inert aria-hidden="true"><table class="tk-table">${TK_HEAD}<tbody>${peek}</tbody></table></div><span class="peek-tag">Tracking ${INSIGHTS.length} major Georgia projects</span></div></section>
+  ${band}</div>`;
+  }
+  const total=INSIGHTS.reduce((a,p)=>a+(p.value||0),0),building=INSIGHTS.filter(p=>tkStage(p)==="Under Construction").length;
+  const secs=PI_INDUSTRIES.filter(x=>INSIGHTS.some(p=>p.sector===x));
+  return `<div class="wrap pi-page tk-page"><header class="pi-head"><h1>Project Tracker</h1><p>Georgia's biggest construction projects in one place: who's leading each one, what it's worth and where it stands. The tracker updates as each Project Insight changes.</p></header>
+  ${view==="monthly"?`<p class="tk-note">Your monthly plan includes limited tracker access, so lead companies and values for annual-only projects are locked. <a href="/dashboard" data-go="dashboard">Switch to annual</a> to see every project in full.</p>`:""}
+  <div class="tk-stats"><div><b>${INSIGHTS.length}</b><span>Projects tracked</span></div><div><b>${tkVal(total)}</b><span>Disclosed investment</span></div><div><b>${building}</b><span>Under construction</span></div></div>
+  <div class="pi-layout"><aside class="pi-filter" aria-label="Filter projects"><h2>Filter Projects</h2>
+    <label for="tk-q">Search</label><input id="tk-q" type="search" placeholder="Project, company or county" value="${esc(state.tq)}">
+    <label for="tk-sort">Sort By</label><select id="tk-sort">${opt("value","Largest Investment",state.tsort)}${opt("new","Recently Updated",state.tsort)}${opt("az","Project Name (A–Z)",state.tsort)}</select>
+    <label for="tk-sec">Industry</label><select id="tk-sec">${opt("All","All Industries",state.tsec)}${secs.map(x=>opt(x,x,state.tsec)).join("")}</select>
+    <label for="tk-reg">Region</label><select id="tk-reg">${opt("All","All Regions",state.treg)}${REGIONS.map(r=>opt(r,r,state.treg)).join("")}</select>
+    <label for="tk-stg">Stage</label><select id="tk-stg">${opt("All","All Stages",state.tstg)}${TK_STAGES.map(x=>opt(x,x,state.tstg)).join("")}</select>
+    <button type="button" class="pi-clear" data-tkclear>Clear filters</button>
+    <p class="pi-count" id="tk-count" role="status"></p></aside>
+  <section class="tk-results"><div class="table-scroll"><table class="tk-table">${TK_HEAD}<tbody id="tk-body"></tbody></table></div></section></div></div>`;
 }
+document.addEventListener("input",e=>{if(e.target.id==="tk-q"){state.tq=e.target.value;tkRows()}});
+document.addEventListener("change",e=>{
+  const k={"tk-sort":"tsort","tk-sec":"tsec","tk-reg":"treg","tk-stg":"tstg"}[e.target.id];
+  if(k){state[k]=e.target.value;tkRows()}
+});
+document.addEventListener("click",e=>{if(e.target.closest("[data-tkclear]")){Object.assign(state,{tq:"",tsort:"value",tsec:"All",treg:"All",tstg:"All"});go("tracker",true)}});
 // Project Insights: in-depth project profiles at /project-insights/<slug>, data in insights/*.js (built into /insights.js).
 const PI_BY=Object.fromEntries(INSIGHTS.map(p=>[p.slug,p]));
 const PI_PAGE_REGIONS=REGIONS;
@@ -2184,7 +2260,7 @@ async function piMember(){
   const {data,error}=await sbc.from("members").select("*").eq("id",session.user.id).maybeSingle();
   if(error)return;
   state.member=data||{id:session.user.id,status:"none"};state.memberAt=Date.now();
-  if(currentRoute.startsWith("pi-")||currentRoute.startsWith("story-"))go(currentRoute,true);
+  if(currentRoute.startsWith("pi-")||currentRoute.startsWith("story-")||currentRoute==="tracker")go(currentRoute,true);
 }
 document.addEventListener("input",e=>{if(e.target.id==="pi-q"){state.pq=e.target.value;piRows()}});
 document.addEventListener("change",e=>{
@@ -3527,6 +3603,7 @@ function go(route,keep,nav){
   app.innerHTML=nl?newsletterPage(true):byId[route]?story(byId[route]):ind?industry(ind):pi?insightPage(pi):views[route]();
   if(route==="archives")newsRows();
   if(route==="insights")piRows();
+  if(route==="tracker"){tkRows();piMember()}
   if(pi||byId[route])piMember();
   tickCountdown();
   document.body.classList.toggle("bare",route==="signin"||route==="reset"||route==="welcome");
