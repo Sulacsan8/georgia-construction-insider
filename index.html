@@ -2117,7 +2117,7 @@ const tkStage=p=>{const s=String(p.status||"").split(" · ")[0];
   return "Planning"};
 const tkVal=v=>!v?"Not disclosed":v>=1000?"$"+(+(v/1000).toFixed(v%1000?1:0))+"B":"$"+(+(+v).toFixed(1))+"M";
 const tkCo=p=>String(p.company||"").replace(/\s*\([^)]*\)/g,"");
-const tkLoc=p=>String(p.place||"").split(",").map(x=>x.trim()).filter(Boolean).slice(-2).join(", ");
+const tkLoc=p=>{const s=String(p.place||"").split(",").map(x=>x.trim()).filter(Boolean),c=([...s].reverse().find(x=>/count(y|ies)/i.test(x))||s[s.length-1]||"").split(";")[0].replace(/^(unincorporated|straddling)\s+/i,"");return c.charAt(0).toUpperCase()+c.slice(1)};
 const tkDate=iso=>iso?new Intl.DateTimeFormat("en-US",{month:"short",day:"numeric",year:"numeric"}).format(new Date(iso+"T12:00:00")):"";
 const tkView=()=>piPreview()?(["guest","monthly","annual"].includes(TK_AS)?TK_AS:"annual"):isAnnual(state.member)?"annual":isMember(state.member)?"monthly":"guest";
 const TK_HEAD=`<thead><tr><th>Project</th><th>Lead Company</th><th>Location</th><th class="val">Value</th><th>Stage</th><th>Updated</th></tr></thead>`;
