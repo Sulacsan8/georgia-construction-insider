@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Transportation",
   region: "Coastal",
+  area: [32.1360, -81.6221],
   title: "Georgia DOT — I-16 Widening, Phase 1 (I-95 to Mile Marker 139.65), Bryan County",
   company: "Georgia DOT",
   place: "I-16 from the I-16/I-95 interchange to mile marker 139.65, Bryan County",

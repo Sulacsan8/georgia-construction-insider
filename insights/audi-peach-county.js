@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "free",
   sector: "Semi-Conductor & Manufacturing",
   region: "Middle Georgia",
+  area: [32.6538, -83.7596],
   title: "Audi — Peach County Manufacturing Plant",
   company: "Audi AG",
   place: "Middle Georgia Megasite, Peach County",

@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "Metro Atlanta",
+  area: [33.3871, -84.2830],
   title: "Hampton Technology Park Owner, LLC — Hampton Technology Park Data Center Campus",
   company: "Hampton Technology Park Owner, LLC",
   place: "Hampton, Henry County",

@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "member",
   sector: "Healthcare",
   region: "Metro Atlanta",
+  area: [33.6950, -84.2560],
   title: "Georgia Forensic Psychiatric Hospital — DeKalb County",
   company: "Georgia Department of Behavioral Health and Developmental Disabilities (DBHDD)",
   place: "Georgia Regional Hospital-Atlanta campus, south DeKalb County",

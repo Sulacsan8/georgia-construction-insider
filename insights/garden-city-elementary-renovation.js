@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Federal & Government",
   region: "Coastal",
+  area: [32.1144, -81.1540],
   title: "Garden City Elementary School Renovation",
   company: "Savannah-Chatham County Public School System; TQ Constructors, Inc.; SSOE, Inc.",
   place: "Garden City Elementary School, Garden City, Chatham County",

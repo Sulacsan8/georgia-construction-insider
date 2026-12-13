@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "member",
   sector: "Transportation",
   region: "Coastal",
+  area: [32.0845, -81.0655],
   title: "Georgia Ports Authority — Ocean Terminal Redevelopment, Port of Savannah",
   company: "Georgia Ports Authority",
   place: "Ocean Terminal, Port of Savannah",

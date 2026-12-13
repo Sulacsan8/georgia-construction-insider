@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "member",
   sector: "Commercial",
   region: "Metro Atlanta",
+  area: [33.9259, -84.4921],
   title: "Wellstar Performance Center (Atlanta City FC) — Marietta",
   company: "AMB Sports and Entertainment (AMBSE)",
   place: "1033 Franklin Gateway SE, Marietta, Cobb County",

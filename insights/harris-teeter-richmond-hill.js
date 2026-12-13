@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Commercial",
   region: "Coastal",
+  area: [31.9382, -81.3036],
   title: "Harris Teeter Richmond Hill Store",
   company: "Harris Teeter (Kroger)",
   place: "Arbor Marketplace at Heartwood, near I-95 and Belfast Keller Road, Richmond Hill, Bryan County",

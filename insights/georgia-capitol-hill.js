@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "free",
   sector: "Federal & Government",
   region: "Metro Atlanta",
+  area: [33.7502, -84.3860],
   title: "Georgia Capitol Hill — New Legislative Office Building & Capitol Renovation",
   company: "Georgia Building Authority",
   place: "Georgia State Capitol, Downtown Atlanta",

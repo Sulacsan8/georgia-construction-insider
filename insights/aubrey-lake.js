@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Industrial",
   region: "North Georgia",
+  area: [34.1652, -84.7998],
   title: "Aubrey Lake, Bartow County",
   company: "Hines; Aubrey Corporation",
   place: "U.S. 411 at I-75, Bartow County, northwest of Atlanta",

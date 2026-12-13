@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Transportation",
   region: "Metro Atlanta",
+  area: [33.6474, -84.4178],
   title: "Hartsfield-Jackson — Fire & Life Safety Enhancement Program",
   company: "City of Atlanta Department of Aviation",
   place: "Hartsfield-Jackson Atlanta International Airport",

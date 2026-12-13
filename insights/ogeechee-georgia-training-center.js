@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Federal & Government",
   region: "Coastal",
+  area: [32.3936, -81.8166],
   title: "Georgia Training Center for Industrial Operations, Statesboro",
   company: "Ogeechee Technical College; Technical College System of Georgia; State of Georgia",
   place: "Ogeechee Technical College campus, Statesboro, Bulloch County",

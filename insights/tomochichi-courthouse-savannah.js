@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "member",
   sector: "Federal & Government",
   region: "Coastal",
+  area: [32.0779, -81.0924],
   title: "Tomochichi Federal Building and U.S. Courthouse Renovation — Savannah",
   company: "U.S. General Services Administration (GSA)",
   place: "125 Bull Street, Wright Square, downtown Savannah, Chatham County",

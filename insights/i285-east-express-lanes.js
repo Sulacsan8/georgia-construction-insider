@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Transportation",
   region: "Metro Atlanta",
+  area: [33.8982, -84.2833],
   title: "Georgia DOT — I-285 East (Top End) Express Lanes",
   company: "Georgia DOT / Top End Mobility Group",
   place: "I-285 across the top and east side of the Perimeter, Fulton and DeKalb counties",

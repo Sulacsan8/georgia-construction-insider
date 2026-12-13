@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Healthcare",
   region: "Metro Atlanta",
+  area: [33.5966, -83.8599],
   title: "Piedmont Healthcare — Piedmont Newton Replacement Hospital, Covington",
   company: "Piedmont Healthcare (filer: Piedmont Newton Hospital, Inc.)",
   place: "New site off Interstate 20, Covington, Newton County",

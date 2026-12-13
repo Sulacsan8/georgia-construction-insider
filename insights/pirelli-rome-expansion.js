@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Semi-Conductor & Manufacturing",
   region: "North Georgia",
+  area: [34.2297, -85.1105],
   title: "Pirelli — Rome Tire Plant and U.S. Headquarters Expansion",
   company: "Pirelli",
   place: "100 Pirelli Drive, Rome, Floyd County",

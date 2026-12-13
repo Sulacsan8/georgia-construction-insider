@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Transportation",
   region: "Coastal",
+  area: [32.0917, -81.0915],
   title: "Georgia Ports Authority — Savannah Container Terminal, Hutchinson Island",
   company: "Georgia Ports Authority",
   place: "Hutchinson Island, Savannah River, Chatham County",

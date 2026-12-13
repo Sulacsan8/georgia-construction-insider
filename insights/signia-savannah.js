@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Commercial",
   region: "Coastal",
+  area: [32.0846, -81.0869],
   title: "Signia by Hilton Savannah — Convention Center Headquarters Hotel",
   company: "Savannah-Georgia Convention Center Authority; Hilton",
   place: "Savannah Convention Center, Hutchinson Island, Savannah",

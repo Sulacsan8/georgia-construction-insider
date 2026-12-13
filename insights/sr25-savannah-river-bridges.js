@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Transportation",
   region: "Coastal",
+  area: [32.1611, -81.1432],
   title: "SR 25 Savannah and Middle River Bridges",
   company: "Georgia Department of Transportation; Scott Bridge Company; Michael Baker International",
   place: "SR 25 over the Savannah and Middle Rivers, near Port Wentworth, Chatham County",

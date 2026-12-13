@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Healthcare",
   region: "Coastal",
+  area: [32.0301, -81.0889],
   title: "Ronald McDonald House, Savannah",
   company: "Ronald McDonald House Charities of the Coastal Empire; West Construction Company",
   place: "Memorial Health campus, Savannah, Chatham County",

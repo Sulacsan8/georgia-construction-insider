@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Federal & Government",
   region: "North Georgia",
+  area: [34.5279, -83.9845],
   title: "University of North Georgia STEM Excellence Center",
   company: "University of North Georgia; University System of Georgia; JE Dunn Construction",
   place: "University of North Georgia, Dahlonega campus, Lumpkin County",

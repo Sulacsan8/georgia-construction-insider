@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "member",
   sector: "Healthcare",
   region: "Coastal",
+  area: [31.9782, -81.1627],
   title: "Dental College of Georgia Savannah Campus — Armstrong Campus, Savannah",
   company: "Augusta University (Dental College of Georgia) with Georgia Southern University",
   place: "Georgia Southern University Armstrong Campus, Savannah, Chatham County",

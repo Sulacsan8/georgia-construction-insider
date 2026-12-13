@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Water",
   region: "Columbus Area",
+  area: [32.4100, -84.9750],
   title: "Columbus Water Works — New South Columbus Wastewater Treatment Facility",
   company: "Columbus Water Works",
   place: "South Columbus, beside the Chattahoochee River, Muscogee County",

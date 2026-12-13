@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "Metro Atlanta",
+  area: [33.6005, -83.6971],
   title: "Meta Stanton Springs Data Center",
   company: "Meta; Holder Construction; DPR Construction",
   place: "Stanton Springs, Newton County",

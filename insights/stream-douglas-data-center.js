@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "Metro Atlanta",
+  area: [33.7251, -84.8249],
   title: "Stream Data Center Campus, Douglas County",
   company: "SDC ATLA, LLC (applicant); Stream Data Centers (developer contact on the state filing)",
   place: "Off Polk Road near Winston, unincorporated Douglas County; access proposed from Jason Industrial Parkway and North Baggett Road",

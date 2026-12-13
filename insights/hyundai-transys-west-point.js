@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Semi-Conductor & Manufacturing",
   region: "Columbus Area",
+  area: [32.8992, -85.1318],
   title: "Hyundai Transys — West Point Powertrain Campus Expansion and Plant 3",
   company: "Hyundai Transys (Hyundai Transys Georgia Powertrain)",
   place: "6801 Kia Parkway, West Point, Troup County",

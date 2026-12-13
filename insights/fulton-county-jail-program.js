@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Federal & Government",
   region: "Metro Atlanta",
+  area: [33.7821, -84.4272],
   title: "Fulton County — Jail Capital Improvement Program, Rice Street Campus",
   company: "Fulton County Board of Commissioners",
   place: "Fulton County Jail campus, 901 Rice Street, Atlanta, Fulton County",

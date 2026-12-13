@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "Augusta Area",
+  area: [33.3996, -82.0055],
   title: "3 G Investments — Nixon Technology Center, South Augusta",
   company: "3 G Investments, LLC",
   place: "1538 and 1550 Four H Club Road and 3806 Mike Padgett Highway, south Augusta, Richmond County",

@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "free",
   sector: "Transportation",
   region: "Metro Atlanta",
+  area: [34.0233, -84.3600],
   title: "GDOT SR 400 Express Lanes",
   company: "Georgia DOT / SR 400 Peach Partners",
   place: "SR 400, Sandy Springs to Forsyth County",

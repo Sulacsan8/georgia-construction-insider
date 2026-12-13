@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Industrial",
   region: "North Georgia",
+  area: [34.3698, -83.2352],
   title: "Walmart — Carnesville Automated Fulfillment Center",
   company: "Walmart",
   place: "Carnesville, Franklin County",

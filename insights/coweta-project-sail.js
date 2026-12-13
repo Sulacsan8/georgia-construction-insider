@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "Metro Atlanta",
+  area: [33.4323, -84.8694],
   title: "Project Sail — Data Center Campus, Coweta County",
   company: "Atlas Development, LLC (state DRI filing)",
   place: "Welcome to Sargent Road and Wagers Mill Road, unincorporated Coweta County",

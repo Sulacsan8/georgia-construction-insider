@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "free",
   sector: "Semi-Conductor & Manufacturing",
   region: "Coastal",
+  area: [32.1235, -81.4857],
   title: "Hyundai Motor Group Metaplant America",
   company: "Hyundai Motor Group",
   place: "Bryan County Megasite, Ellabell",

@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Industrial",
   region: "Coastal",
+  area: [32.1491, -81.1632],
   title: "Port Wentworth Commerce Center, Port Wentworth",
   company: "PWCC Landco Main, LLC (developer party to the city agreement); Dermody Properties (Building B)",
   place: "Off Highway 21, Port Wentworth, Chatham County, near the Port of Savannah",

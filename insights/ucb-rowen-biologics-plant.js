@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Semi-Conductor & Manufacturing",
   region: "Metro Atlanta",
+  area: [33.9887, -83.8980],
   title: "UCB — U.S. Biologics Manufacturing Campus at Rowen, Gwinnett County",
   company: "UCB (lessee: UCB Biopharma Inc.)",
   place: "Rowen innovation district, eastern Gwinnett County",

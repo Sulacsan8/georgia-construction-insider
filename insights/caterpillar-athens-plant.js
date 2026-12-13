@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Semi-Conductor & Manufacturing",
   region: "North Georgia",
+  area: [33.9598, -83.3764],
   title: "Caterpillar Athens Manufacturing Plant, Clarke and Oconee Counties",
   company: "Caterpillar Inc. (owner); Gray (engineering, design and construction)",
   place: "Orkin Site industrial tract, Athens, straddling Clarke and Oconee counties",

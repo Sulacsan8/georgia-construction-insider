@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Energy & Solar",
   region: "Middle Georgia",
+  area: [32.9889, -83.8876],
   title: "Oglethorpe Power — Smarr Combined-Cycle Generating Facility",
   company: "Oglethorpe Power Corporation",
   place: "Beside the existing Smarr Energy Facility, Smarr, Monroe County",

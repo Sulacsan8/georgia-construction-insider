@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Energy & Solar",
   region: "South Georgia",
+  area: [31.5944, -83.2504],
   title: "NextEra — Amber Meadow Solar and Battery Storage, Ocilla",
   company: "Amber Meadow Solar, LLC (NextEra Energy Resources)",
   place: "Southwest of Ocilla, Irwin County",

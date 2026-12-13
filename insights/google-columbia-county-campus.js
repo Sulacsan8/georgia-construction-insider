@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "Augusta Area",
+  area: [33.5585, -82.3209],
   title: "Kinetic Infrastructure Solutions — White Oak Data Center Campus (Google-Linked), Columbia County",
   company: "Kinetic Infrastructure Solutions, LLC (permit applicant); Google (end user named by county officials)",
   place: "West of Interstate 20 and Appling Harlem Road, near Appling, Columbia County",

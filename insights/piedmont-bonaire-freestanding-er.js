@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Healthcare",
   region: "Middle Georgia",
+  area: [32.5438, -83.5960],
   title: "Piedmont Macon Bonaire Freestanding Emergency Department",
   company: "Piedmont Macon Medical; Piedmont Healthcare",
   place: "Highway 96 and Butten Drive, Bonaire, Houston County",

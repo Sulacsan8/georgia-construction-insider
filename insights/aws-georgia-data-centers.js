@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "member",
   sector: "Data Center",
   region: "Metro Atlanta",
+  area: [33.2946, -83.9660],
   title: "AWS — Butts & Douglas Data Center Campuses",
   company: "AWS",
   place: "Butts and Douglas counties",

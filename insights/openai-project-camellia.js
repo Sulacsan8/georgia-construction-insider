@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "Coastal",
+  area: [32.2960, -81.2354],
   title: "OpenAI — Project Camellia Data Center Campus, Effingham County",
   company: "OpenAI",
   place: "Savannah Gateway Industrial Hub, near Rincon, Effingham County",

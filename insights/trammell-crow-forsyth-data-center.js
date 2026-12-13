@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "Middle Georgia",
+  area: [33.0345, -83.9389],
   title: "Trammell Crow Company — Forsyth Technology Campus",
   company: "Trammell Crow Company",
   place: "Johnsonville, Smith and Collier roads, west of I-75, Forsyth, Monroe County",

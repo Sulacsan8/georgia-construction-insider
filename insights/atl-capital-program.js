@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "member",
   sector: "Transportation",
   region: "Metro Atlanta",
+  area: [33.6374, -84.4298],
   title: "Hartsfield-Jackson Atlanta International Airport — ATLNext Capital Program",
   company: "City of Atlanta Department of Aviation",
   place: "Hartsfield-Jackson Atlanta International Airport",

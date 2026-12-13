@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "member",
   sector: "Semi-Conductor & Manufacturing",
   region: "Coastal",
+  area: [32.1115, -81.4737],
   title: "HL-GA Battery Company — Bryan County Cell Plant",
   company: "Hyundai Motor Group / LG Energy Solution",
   place: "Hyundai Metaplant campus, Ellabell",

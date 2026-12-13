@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Energy & Solar",
   region: "North Georgia",
+  area: [34.1802, -84.7798],
   title: "Qcells — Cartersville Solar Manufacturing Complex",
   company: "Qcells (Hanwha Solutions)",
   place: "Highland 75 Industrial Park, Bartow County",

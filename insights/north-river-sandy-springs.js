@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Commercial",
   region: "Metro Atlanta",
+  area: [33.8802, -84.3798],
   title: "North River Redevelopment, Sandy Springs",
   company: "Woodfield Development; Fortune-Johnson; Brock Hudgins Architects",
   place: "North River Shopping Center, 8830 Roswell Road, Sandy Springs, Fulton County",

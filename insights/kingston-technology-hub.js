@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "North Georgia",
+  area: [34.2367, -84.9450],
   title: "Thor Equities (Thor Acquisition WC LLC) — Kingston Technology Hub, Bartow County",
   company: "Thor Equities (Thor Acquisition WC LLC)",
   place: "Off State Route 293, Kingston, Bartow County",

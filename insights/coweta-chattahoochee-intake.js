@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Water",
   region: "Metro Atlanta",
+  area: [33.3807, -84.7997],
   title: "Coweta County Water & Sewerage Authority — Chattahoochee River Raw Water Intake and Pump Station",
   company: "Coweta County Water & Sewerage Authority",
   place: "Chattahoochee River near Newnan, Coweta County",

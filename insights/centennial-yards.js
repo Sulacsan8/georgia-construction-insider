@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "member",
   sector: "Commercial",
   region: "Metro Atlanta",
+  area: [33.7554, -84.4008],
   title: "Centennial Yards — Downtown Atlanta Mixed-Use District",
   company: "Centennial Yards Company (CIM Group)",
   place: "The Gulch, Downtown Atlanta",

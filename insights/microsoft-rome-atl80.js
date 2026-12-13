@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "North Georgia",
+  area: [34.2570, -85.1647],
   title: "Microsoft — ATL80 Data Center Campus, Rome",
   company: "Microsoft",
   place: "Huffaker Road, Rome, Floyd County",

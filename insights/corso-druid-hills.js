@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Healthcare",
   region: "Metro Atlanta",
+  area: [33.7790, -84.3454],
   title: "Corso Druid Hills, DeKalb County",
   company: "Galerie Living (developer); Emory University (property owner and land partner); Brasfield & Gorrie (general contractor)",
   place: "1260 Briarcliff Road NE, Emory Briarcliff campus, Druid Hills area, unincorporated DeKalb County",

@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Federal & Government",
   region: "North Georgia",
+  area: [33.9496, -83.3805],
   title: "UGA Creswell Hall Renovation, Athens",
   company: "University System of Georgia Board of Regents; University of Georgia; UGA Real Estate Foundation affiliate",
   place: "Creswell Hall, University of Georgia campus, Athens, Clarke County",

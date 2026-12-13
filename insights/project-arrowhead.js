@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "South Georgia",
+  area: [31.5944, -83.2804],
   title: "Premier Data Center Development — Project Arrowhead, Irwin County",
   company: "Premier Data Center Development, LLC",
   place: "Five parcels west of Ocilla, unincorporated Irwin County",

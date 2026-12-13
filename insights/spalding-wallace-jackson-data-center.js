@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "Metro Atlanta",
+  area: [33.2510, -84.2477],
   title: "Wallace Jackson, LLC — Wallace Jackson Data Center Campus, Spalding County",
   company: "Wallace Jackson, LLC",
   place: "5745 and 5841 Jackson Road, near I-75 Exit 205, Spalding County",

@@ -482,29 +482,99 @@ nav.main>a:hover,nav.main summary:hover{color:#cc050d}
 .launch-note{margin:10px 0 0;color:#ddd;font-size:13px}
 .wrap>.launch:last-child{margin-bottom:56px}
 .peek-wrap{position:relative;overflow:hidden;border-radius:12px}
-.tk-table{width:100%;border-collapse:collapse;font-size:15px;min-width:860px;background:#fff}
-.tk-table th{text-align:left;font-size:12.5px;text-transform:uppercase;letter-spacing:.05em;color:#444;padding:12px 14px;border-bottom:2px solid #000;background:#fafafa;white-space:nowrap}
-.tk-table td{padding:13px 14px;border-bottom:1px solid #e6e6e6;vertical-align:top;line-height:1.35}
-.tk-table tbody tr:hover td{background:#fafafa}
-.tk-table th.val,.tk-table td.val{text-align:right;white-space:nowrap}.tk-table td.val{font-weight:700}
-.tk-proj{min-width:250px}.tk-proj a{font-weight:700;color:#000;text-decoration:none}.tk-proj a:hover{color:#cc050d;text-decoration:underline}
-.tk-proj span,.tk-sub{display:block;font-size:13px;color:#666;margin-top:3px}
-.tk-upd{white-space:nowrap;color:#555;font-size:14px}
-.tk-lock{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;color:#cc050d;white-space:nowrap}
-.stage.st-build{background:#cc050d;color:#fff}
-.tk-empty{text-align:center;color:#555;padding:28px 14px!important}
-.tk-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:22px}
-.tk-stats div{background:#000;color:#fff;border-radius:12px;border-top:4px solid #cc050d;padding:16px 20px}
-.tk-stats b{display:block;font-size:clamp(22px,3vw,34px);font-weight:900;line-height:1.1}
-.tk-stats span{font-size:12.5px;text-transform:uppercase;letter-spacing:.06em;color:#cfcfcf;font-weight:600}
-.tk-note{background:#fff5f5;border:1px solid #f2c4c6;border-left:5px solid #cc050d;border-radius:10px;padding:12px 16px;margin:18px 0 0;font-size:15.5px}
+.tk-page{padding-bottom:34px}
+.tk-top{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-top:26px}
+.tk-top h1{margin:0}
+.tk-badge{display:inline-flex;align-items:center;gap:6px;border:1px solid #d6d6d6;border-radius:99px;padding:7px 14px;font-size:13px;font-weight:700;white-space:nowrap;background:#fff}
+.tk-intro{display:flex;align-items:center;justify-content:space-between;gap:20px;margin:8px 0 12px}
+.tk-intro p{margin:0;color:#555;font-size:15px;line-height:1.5;flex:1;min-width:0}
+.tk-views{display:flex;flex:none;background:#f0f0f0;border-radius:10px;padding:4px}
+.tk-views button{display:flex;align-items:center;gap:7px;border:0;background:none;border-radius:7px;padding:9px 14px;font:inherit;font-size:14px;font-weight:700;color:#666;cursor:pointer}
+.tk-views button[aria-pressed="true"]{background:#cc050d;color:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.tk-note{background:#fff5f5;border:1px solid #f2c4c6;border-left:5px solid #cc050d;border-radius:10px;padding:12px 16px;margin:0 0 12px;font-size:15px}
 .tk-note a{color:#cc050d;font-weight:700}
-.tk-peek-mod{margin-top:28px}
-@media (max-width:700px){.tk-table{min-width:0}.tk-table thead{display:none}.tk-table tr{display:block;border-bottom:1px solid #e6e6e6;padding:8px 0}
-.tk-table td{display:flex;justify-content:space-between;align-items:flex-start;gap:16px;border:0;padding:5px 14px;text-align:right}
-.tk-table td::before{content:attr(data-l);font-size:12px;text-transform:uppercase;letter-spacing:.04em;color:#777;font-weight:700;text-align:left;flex:none;padding-top:2px}
-.tk-table td.tk-proj{display:block;text-align:left;padding-top:8px}.tk-table td.tk-proj::before{content:none}
-.tk-stats{gap:8px}.tk-stats div{padding:12px 12px}.tk-stats span{font-size:11px}}
+.tk-bar{background:#000;color:#fff;border-left:4px solid #cc050d;border-radius:12px;padding:0 20px}
+.tk-bar-grid{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:16px;padding:16px 0}
+.tk-f{display:block;min-width:0;font-size:13px;font-weight:700}
+.tk-f>span:first-child{display:block;margin-bottom:8px}
+.tk-f select,.tk-f input{width:100%;min-width:0;box-sizing:border-box;border:1px solid #d0d0d0;border-radius:8px;background:#fff;color:#111;padding:10px 12px;font:inherit;font-size:14px;font-weight:500}
+.tk-qwrap{position:relative;display:block}.tk-qwrap svg{position:absolute;left:12px;top:50%;transform:translateY(-50%);color:#888}.tk-qwrap input{padding-left:36px}
+.tk-bar-foot{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;border-top:1px solid rgba(255,255,255,.18);padding:8px 0}
+.tk-bar-foot p{margin:0;font-size:13.5px;font-weight:700;color:rgba(255,255,255,.8)}.tk-bar-foot b{color:#fff}
+.tk-reset{display:inline-flex;align-items:center;gap:6px;border:0;border-radius:99px;background:#cc050d;color:#fff;padding:6px 14px;font:inherit;font-size:13px;font-weight:700;cursor:pointer}.tk-reset:hover{background:#a8040b}
+.tk-err{background:#fff8e6;border:1px solid #f0d58a;border-radius:8px;padding:12px 14px;margin:14px 0 0;font-size:14px}
+#tk-mapview{margin-top:14px}
+.tk-mapgrid{display:grid;grid-template-columns:minmax(0,1fr) 360px;gap:12px;align-items:start}
+.tk-mapbox{position:relative;min-width:0;overflow:hidden;border:1px solid #e3e3e3;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+#tk-map{height:650px;background:#eef0f2;z-index:0}
+.tk-maploading{position:absolute;left:16px;top:16px;margin:0;background:#fff;border-radius:6px;padding:10px 12px;font-size:14px;z-index:5}
+.tk-legend{position:absolute;left:12px;right:12px;bottom:24px;z-index:500;pointer-events:none}
+.tk-legend ul{pointer-events:auto;list-style:none;margin:0;padding:8px;display:flex;flex-wrap:wrap;gap:2px;background:#fff;border-radius:8px;box-shadow:0 2px 8px rgba(0,0,0,.18);max-height:160px;overflow-y:auto}
+.tk-legend button{display:inline-flex;align-items:center;gap:6px;border:1px solid transparent;background:none;border-radius:6px;padding:5px 8px;font:inherit;font-size:12px;color:#000;cursor:pointer}
+.tk-legend button:hover{background:#f3f3f3}.tk-legend button[aria-pressed="true"]{background:#f1f1f1;border-color:#bdbdbd;font-weight:700}
+.tk-legend button span{width:10px;height:10px;border-radius:50%;flex:none}
+.tk-pin{background:none;border:0}
+.tk-pop img{display:block;width:100%;height:120px;object-fit:cover;border-radius:6px;margin-bottom:8px}
+.tk-pop p{margin:0}.tk-pop-sec{font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#cc050d}
+.tk-pop p.tk-pop-t{font-size:15px;font-weight:800;line-height:1.3;margin:4px 0;color:#000}.tk-pop-loc{font-size:12.5px;color:#666}
+.tk-pop a{display:inline-block;margin-top:8px;font-weight:700;color:#cc050d!important;text-decoration:none}
+.tk-aside{min-width:0;height:650px;overflow-y:auto;background:#fff;border:1px solid #e3e3e3;border-radius:12px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.tk-none{text-align:center;padding:28px 20px 20px}.tk-none-art{display:block;margin:0 auto 10px}
+.tk-none h3{font-size:24px;margin:0}.tk-none>p{max-width:280px;margin:8px auto 0;font-size:14px;line-height:1.45;color:#555}
+.tk-info{display:flex;gap:8px;align-items:flex-start;text-align:left;background:#f3f3f3;border-radius:8px;padding:10px 12px;margin-top:16px;font-size:12.5px;line-height:1.45;color:#555}.tk-info svg{flex:none;margin-top:1px}
+.tk-sel{border-bottom:2px solid #cc050d;background:#fbf8f6;padding:10px 20px 20px}
+.tk-sel-top{display:flex;justify-content:space-between;gap:10px;align-items:flex-start}.tk-sel-top p{margin:0;font-size:11px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#cc050d}
+.tk-sel-top button,.tk-inline-head button{display:inline-flex;align-items:center;gap:4px;border:0;background:none;color:#cc050d;font:inherit;font-size:13px;font-weight:700;cursor:pointer;flex:none}
+.tk-sel h3{font-size:22px;line-height:1.2;margin:8px 0 14px}
+.tk-dl{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:0}.tk-dl dt{font-size:13px;font-weight:800;color:#000;margin-bottom:3px}.tk-dl dd{margin:0;font-size:14px;font-weight:600;line-height:1.4}
+.tk-latest{border-left:3px solid #cc050d;padding-left:14px;margin-top:16px}.tk-latest p{margin:0;font-size:14px;line-height:1.5}.tk-latest .tk-dh{font-size:13px;font-weight:800;color:#cc050d;margin-bottom:3px}
+.tk-statline{font-size:13.5px;color:#555;line-height:1.5;margin:12px 0 0}
+.tk-explore{display:inline-flex;align-items:center;gap:8px;margin-top:16px;background:#000;color:#fff!important;border-radius:8px;padding:11px 16px;font-size:14px;font-weight:700;text-decoration:none}.tk-explore:hover{background:#cc050d}
+.tk-lock{display:inline-flex;align-items:center;gap:5px;font-size:12.5px;font-weight:700;color:#cc050d;white-space:nowrap}
+.tk-list-head{display:flex;align-items:center;justify-content:space-between;gap:8px;margin:0 16px;border-top:1px solid #eee;padding:16px 0 8px}
+.tk-sel+.tk-list-head{border-top:0}
+.tk-list-head h3{display:flex;align-items:center;gap:8px;margin:0;font-size:15px}
+.tk-list-head button{border:0;background:none;color:#cc050d;font:inherit;font-size:12.5px;font-weight:700;cursor:pointer}
+.tk-list{list-style:none;margin:0 16px;padding:0}.tk-list li+li{border-top:1px solid #eee}
+.tk-list button{display:flex;align-items:flex-start;gap:10px;width:100%;border:0;background:none;text-align:left;font:inherit;padding:12px 4px;border-radius:6px;cursor:pointer;color:#111}
+.tk-list button:hover{background:#faf6f4}.tk-list button[aria-pressed="true"]{background:#fff1f1}
+.tk-ico{display:flex;align-items:center;justify-content:center;width:36px;height:36px;flex:none;border:1px solid #e3e3e3;background:#f5f5f5;border-radius:8px}
+.tk-li{flex:1;min-width:0}.tk-li b{display:block;font-size:14px;line-height:1.3}.tk-li small{display:block;margin-top:3px;font-size:12px;color:#666}
+.tk-li em{display:inline-block;margin-top:5px;font-style:normal;font-size:11px;background:#f1f1f1;color:#555;border-radius:4px;padding:2px 8px}
+.tk-chev{color:#888;margin-top:8px}
+.tk-grid{list-style:none;margin:0;padding:16px 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:16px;align-items:start}
+.tk-card{border:1px solid #dedede;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.05)}
+.tk-card:hover,.tk-card.on{border-color:#e08a8e}
+.tk-card button{display:grid;width:100%;border:0;background:none;padding:0;text-align:left;font:inherit;color:#111;cursor:pointer}
+.tk-card-img{position:relative;display:block;height:200px;overflow:hidden;background:linear-gradient(135deg,#e6e6e6,#f4f4f4)}
+.tk-card-ph{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) scale(2.4);color:#aaa}
+.tk-card-img img{position:relative;width:100%;height:100%;object-fit:cover;display:block;transition:transform .3s}.tk-card:hover .tk-card-img img{transform:scale(1.05)}
+.tk-card-shade{position:absolute;inset:0;background:linear-gradient(to top,rgba(0,0,0,.85),rgba(0,0,0,.08) 45%,transparent)}
+.tk-pill{position:absolute;right:10px;top:10px;max-width:88%;border-radius:99px;padding:4px 11px;font-size:11px;font-weight:800;box-shadow:0 1px 3px rgba(0,0,0,.25)}
+.tk-pill.st-plan{background:#fff;color:#000}.tk-pill.st-next{background:#d4d4d4;color:#000}.tk-pill.st-build{background:#cc050d;color:#fff}.tk-pill.st-go{background:#000;color:#fff}
+.tk-card-sec{position:absolute;left:12px;right:12px;bottom:9px;font-size:10px;font-weight:800;letter-spacing:.15em;text-transform:uppercase;color:#fff}
+.tk-card-title{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;margin:10px 12px 0;font-size:15px;font-weight:800;line-height:1.3;min-height:39px}
+.tk-card-act{display:flex;align-items:center;justify-content:space-between;margin:8px 12px 12px;padding-top:8px;border-top:1px solid #eee;font-size:14px;font-weight:700;color:#cc050d}
+.tk-card.on .tk-card-chev svg{transform:rotate(180deg)}
+.tk-inline{grid-column:1/-1;order:var(--o-m)}
+.tk-inline-box{border:1px solid #f0b9bc;border-radius:12px;background:#fff;padding:24px}
+.tk-inline-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px;margin-bottom:16px}.tk-inline-head h3{margin:0;font-size:24px;line-height:1.2}
+.tk-pager{display:flex;align-items:center;justify-content:center;gap:16px;padding:4px 0 20px;font-size:14px}
+.tk-pager button{border:0;border-radius:8px;background:#cc050d;color:#fff;padding:9px 16px;font:inherit;font-weight:700;cursor:pointer}.tk-pager button:disabled{opacity:.4;cursor:not-allowed}
+.tk-empty{text-align:center;padding:32px 20px;color:#555}.tk-empty svg{width:24px;height:24px;color:#aaa}.tk-empty h3{margin:8px 0 0;font-size:20px;color:#000}.tk-empty p{margin:8px 0 0;font-size:14px}
+.tk-empty button{margin-top:12px;border:0;background:none;color:#cc050d;font:inherit;font-weight:700;cursor:pointer}
+.tk-help{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px;border:1px solid #dedede;border-radius:16px;background:#fff;padding:14px}
+.tk-help-card{display:flex;flex-direction:column;border-radius:12px;padding:20px}
+.tk-help-tag{display:flex;align-items:center;gap:12px;margin:0;font-size:11px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:#666}
+.tk-help-tag span{display:flex;border-radius:8px;background:#fdeaea;color:#cc050d;padding:9px}
+.tk-help-card h3{margin:16px 0 0;font-size:20px}.tk-help-card>p:not(.tk-help-tag){margin:12px 0 24px;font-size:14px;line-height:1.6;color:#555}
+.tk-help-card a{margin-top:auto;display:block;text-align:center;background:#cc050d;color:#fff!important;border-radius:8px;padding:12px 16px;font-size:14px;font-weight:700;text-decoration:none}.tk-help-card a:hover{background:#a8040b}
+.tk-help-dark{background:#000;color:#fff}.tk-help-dark .tk-help-tag{color:rgba(255,255,255,.7)}.tk-help-dark .tk-help-tag span{background:rgba(255,255,255,.12);color:#fff}.tk-help-dark h3{color:#fff}.tk-help-card.tk-help-dark>p:not(.tk-help-tag){color:rgba(255,255,255,.8)}
+.tk-peek-mod{margin-top:28px}.tk-peek-mod .tk-grid{padding:4px}
+@media (min-width:640px) and (max-width:899px){.tk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tk-inline{order:var(--o-s)}}
+@media (min-width:900px){.tk-inline{order:var(--o-l)}}
+@media (max-width:1023px){.tk-bar-grid{grid-template-columns:1fr 1fr 1fr}.tk-f-q{grid-column:1/-1}.tk-mapgrid{grid-template-columns:minmax(0,1fr)}#tk-map{height:440px}.tk-aside{height:auto;overflow:visible}}
+@media (max-width:639px){.tk-grid{grid-template-columns:minmax(0,1fr)}.tk-bar-grid{grid-template-columns:minmax(0,1fr)}.tk-intro{flex-direction:column;align-items:flex-start}.tk-top{flex-wrap:wrap}.tk-help{grid-template-columns:minmax(0,1fr)}.tk-dl{grid-template-columns:minmax(0,1fr)}.tk-legend{bottom:22px}.tk-legend ul{max-height:84px}.tk-inline-box{padding:18px}}
 .peek{filter:blur(5px);user-select:none;pointer-events:none}
 .peek-tag{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);background:#000;color:#fff;font-weight:700;padding:11px 20px;border-radius:99px;white-space:nowrap}
 .launch-offers{margin-top:24px}
@@ -2001,7 +2071,7 @@ const trackable=STORIES.filter(s=>s.status);
 const trackRow=s=>`<tr><td>${link(s,short(s))}</td><td>${s.where}</td><td>${s.who}</td><td class="val">${s.valueLabel}</td><td><span class="stage st-${s.st}">${s.status}</span></td></tr>`;
 const pastRow=s=>`<article class="past">${link(s,`<div class="row mono"><span class="cat">${s.sector}</span><span>${s.date}</span><span>${s.region}</span></div><h3>${s.title}</h3><p>${s.dek}</p>`)}</article>`;
 const inTopic=(s,t)=>t==="All"||TOPICS[t].includes(s.sector);
-const state={dtab:"overview",db:"loading",member:null,memberAt:0,dbMsg:"",authMode:"signin",authNote:"",topic:"All",region:"All",nq:"",nreg:"All",nsort:"new",nlimit:24,iq:"",ireg:"All",isort:"new",ilimit:12,pq:"",psort:"featured",pind:"All",preg:"All",pacc:"All",piAsGuest:false,q:"",tSector:"All",tRegion:"All",desc:true,tq:"",tsort:"value",tsec:"All",treg:"All",tstg:"All"};
+const state={dtab:"overview",db:"loading",member:null,memberAt:0,dbMsg:"",authMode:"signin",authNote:"",topic:"All",region:"All",nq:"",nreg:"All",nsort:"new",nlimit:24,iq:"",ireg:"All",isort:"new",ilimit:12,pq:"",psort:"featured",pind:"All",preg:"All",pacc:"All",piAsGuest:false,q:"",tSector:"All",tRegion:"All",desc:true,tq:"",tview:"map",tsecs:[],treg:"All",tsort:"featured",tpage:1,tsel:null};
 
 function home(){
   // Lead = the newest story with a real photo (stories whose image is a logo carry logo:true and are skipped).
@@ -2104,72 +2174,177 @@ document.addEventListener("change",e=>{
   if(e.target.id==="i-region"){state.ireg=e.target.value;state.ilimit=IND_PAGE;indRows()}
   if(e.target.id==="i-sort"){state.isort=e.target.value;indRows()}
 });
-// Project Tracker: one row per Project Insight. Annual members see everything. Monthly members see every
-// project, but annual-only rows hide the lead company and value. Guests get a blurred preview and the sign-up.
+// Project Tracker: every Project Insight on a Georgia map (Leaflet + OpenStreetMap) and in a card grid,
+// laid out like the Texas Construction Hub tracker. Each insight carries area: [lat, lng] for its pin.
+// Annual members see everything. Monthly members see every project, but annual-only projects hide the
+// owner and investment. Guests get the sign-up pitch and a blurred preview.
 // On preview hosts, ?as=guest|monthly|annual picks the view for testing (default annual).
 const TK_AS=new URLSearchParams(location.search).get("as");
-const TK_STAGES=["Planning","Approved","Under Construction","Complete"];
 const TK_CLS={"Planning":"st-plan","Approved":"st-next","Under Construction":"st-build","Complete":"st-go"};
+const TK_COLORS={"Civil":"#8b5e34","Commercial":"#c11519","Data Center":"#2563eb","Energy & Solar":"#15803d","Federal & Government":"#475569","Healthcare":"#be185d","Industrial":"#c2410c","Semi-Conductor & Manufacturing":"#0f766e","Transportation":"#4338ca","Water":"#0369a1"};
+const TK_GA=[[30.36,-85.61],[35.0,-80.84]];
+const TK_PAGE=32;
+const TK={map:null,layer:null,L:null,loading:null,markers:{}};
 const tkStage=p=>{const s=String(p.status||"").split(" · ")[0];
   if(/^(operat|open\b|construction complete|completed)/i.test(s))return "Complete";
   if(p.stage==="build"||p.stage==="go")return "Under Construction";
   if(p.stage==="next"||/approved|awarded|agreement|dedicated|rezoned/i.test(s))return "Approved";
   return "Planning"};
 const tkVal=v=>!v?"Not disclosed":v>=1000?"$"+(+(v/1000).toFixed(v%1000?1:0))+"B":"$"+(+(+v).toFixed(1))+"M";
-const tkCo=p=>String(p.company||"").replace(/\s*\([^)]*\)/g,"");
 const tkLoc=p=>{const s=String(p.place||"").split(",").map(x=>x.trim()).filter(Boolean),c=([...s].reverse().find(x=>/count(y|ies)/i.test(x))||s[s.length-1]||"").split(";")[0].replace(/^(unincorporated|straddling)\s+/i,"");return c.charAt(0).toUpperCase()+c.slice(1)};
 const tkDate=iso=>iso?new Intl.DateTimeFormat("en-US",{month:"short",day:"numeric",year:"numeric"}).format(new Date(iso+"T12:00:00")):"";
 const tkView=()=>piPreview()?(["guest","monthly","annual"].includes(TK_AS)?TK_AS:"annual"):isAnnual(state.member)?"annual":isMember(state.member)?"monthly":"guest";
-const TK_HEAD=`<thead><tr><th>Project</th><th>Lead Company</th><th>Location</th><th class="val">Value</th><th>Stage</th><th>Updated</th></tr></thead>`;
-const tkRow=(p,view)=>{const lock=view!=="annual"&&p.access==="annual",L=`<span class="tk-lock">${ICON_LOCK} Annual members</span>`,st=tkStage(p);
-  return `<tr><td class="tk-proj"><a href="/project-insights/${p.slug}" data-go="pi-${p.slug}">${p.title}</a><span>${p.sector}</span></td><td data-l="Lead Company">${lock?L:esc(tkCo(p))}</td><td data-l="Location"><div>${esc(tkLoc(p))}<span class="tk-sub">${p.region}</span></div></td><td data-l="Value" class="val">${lock?L:tkVal(p.value)}</td><td data-l="Stage"><span class="stage ${TK_CLS[st]}">${st}</span></td><td data-l="Updated" class="tk-upd">${tkDate(p.updated)}</td></tr>`};
-const tkSort=(list,k)=>k==="new"?list.sort((a,b)=>String(b.updated).localeCompare(String(a.updated))):k==="az"?list.sort((a,b)=>a.title.localeCompare(b.title)):list.sort((a,b)=>(b.value||0)-(a.value||0));
-function tkRows(){
-  const body=document.getElementById("tk-body");if(!body)return;
-  const q=state.tq.trim().toLowerCase(),view=tkView();
-  const list=tkSort(INSIGHTS.filter(p=>(state.tsec==="All"||p.sector===state.tsec)&&(state.treg==="All"||p.region===state.treg)&&(state.tstg==="All"||tkStage(p)===state.tstg)&&(!q||[p.title,p.company,p.place,p.sector,p.region,p.status].join(" ").toLowerCase().includes(q))),state.tsort);
-  body.innerHTML=list.length?list.map(p=>tkRow(p,view)).join(""):`<tr><td colspan="6" class="tk-empty">No projects match. Clear the filters or try another search.</td></tr>`;
-  document.getElementById("tk-count").textContent=`Showing ${list.length} of ${INSIGHTS.length} projects`;
+const tkLocked=p=>tkView()!=="annual"&&p.access==="annual";
+const TK_I={
+  map:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Zm0 0v14m6-12v14"/></svg>',
+  grid:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></g></svg>',
+  search:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></g></svg>',
+  bld:'<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"><path d="M4 21V5l8-2v18M12 8l8 2v11M2 21h20"/><path d="M7 8h2M7 12h2M7 16h2M15 13h2M15 17h2"/></g></svg>',
+  star:'<svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><path fill="none" stroke="#cc050d" stroke-width="2" stroke-linejoin="round" d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9Z"/></svg>',
+  info:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 11v5M12 8h.01"/></g></svg>',
+  chat:'<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12Z"/></svg>',
+  hat:'<svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 17h18v2H3zM5 17v-3a7 7 0 0 1 14 0v3"/><path d="M10 7v4M14 7v4"/></g></svg>',
+  x:'<svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.6" d="M6 6l12 12M18 6 6 18"/></svg>',
+  down:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" d="m6 9 6 6 6-6"/></svg>',
+  right:'<svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" d="m9 6 6 6-6 6"/></svg>',
+  out:'<svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2.4" d="M7 17 17 7M8 7h9v9"/></svg>'};
+const TK_PIN_ART='<svg class="tk-none-art" viewBox="0 0 112 80" width="112" height="80" aria-hidden="true"><path d="M14 30 38 22l30 10 30-10v46l-30 10-30-10-24 8Z" fill="none" stroke="#c9c9c9" stroke-width="2.5" stroke-linejoin="round"/><path d="M38 22v46M68 32v46" stroke="#c9c9c9" stroke-width="2.5"/><path d="M56 50S42 33 42 24a14 14 0 1 1 28 0c0 9-14 26-14 26Z" fill="#fff" stroke="#cc050d" stroke-width="3"/><circle cx="56" cy="24" r="5" fill="none" stroke="#cc050d" stroke-width="3"/></svg>';
+const tkSort=(list,k)=>k==="value"?list.sort((a,b)=>(b.value||0)-(a.value||0)):k==="new"?list.sort((a,b)=>String(b.updated).localeCompare(String(a.updated))||a.order-b.order):k==="az"?list.sort((a,b)=>a.title.localeCompare(b.title)):k==="za"?list.sort((a,b)=>b.title.localeCompare(a.title)):list.sort((a,b)=>a.order-b.order);
+function tkList(){
+  const q=state.tq.trim().toLowerCase();
+  return tkSort(INSIGHTS.filter(p=>(!state.tsecs.length||state.tsecs.includes(p.sector))&&(state.treg==="All"||p.region===state.treg)&&(!q||[p.title,p.company,p.place,p.sector,p.region,p.status].join(" ").toLowerCase().includes(q))),state.tsort);
+}
+const tkSectors=()=>PI_INDUSTRIES.filter(x=>INSIGHTS.some(p=>p.sector===x));
+const tkDetails=p=>{const lk=tkLocked(p),L=`<span class="tk-lock">${ICON_LOCK} Annual members</span>`;
+  return `<dl class="tk-dl"><div><dt>Location</dt><dd>${esc(p.place)}</dd></div><div><dt>Investment</dt><dd>${lk?L:tkVal(p.value)}</dd></div><div><dt>Owner / Developer</dt><dd>${lk?L:esc(p.company)}</dd></div><div><dt>Updated</dt><dd>${tkDate(p.updated)}</dd></div></dl>
+  <div class="tk-latest"><p class="tk-dh">Latest Status</p><p>${esc(p.status)}</p></div>
+  ${p.statline?`<p class="tk-statline">${esc(p.statline)}</p>`:""}
+  <a class="tk-explore" href="/project-insights/${p.slug}" data-go="pi-${p.slug}">Explore Project ${TK_I.out}</a>`};
+const tkCard=(p,i,on)=>{const sg=tkStage(p);
+  return `<li class="tk-card${on?" on":""}" style="order:${i*2}"><button type="button" data-tkcard="${p.slug}" aria-expanded="${on}"><span class="tk-card-img"><span class="tk-card-ph">${TK_I.bld}</span>${p.img?`<img src="${p.img}" alt="${esc(p.alt)}" loading="lazy">`:""}<span class="tk-card-shade"></span><span class="tk-pill ${TK_CLS[sg]}">${sg}</span><span class="tk-card-sec">${p.sector}</span></span><span class="tk-card-title">${p.title}</span><span class="tk-card-act">${on?"Close details":"View Project Details"} <span class="tk-card-chev">${TK_I.down}</span></span></button></li>`};
+const tkEmpty=()=>`<div class="tk-empty">${TK_I.search}<h3>No Matching Projects</h3><p>Try a different project, company, industry or region.</p><button type="button" data-tkreset>Clear All Filters</button></div>`;
+function tkGrid(list){
+  const pages=Math.max(1,Math.ceil(list.length/TK_PAGE));state.tpage=Math.min(state.tpage,pages);
+  const st=(state.tpage-1)*TK_PAGE,pg=list.slice(st,st+TK_PAGE);let html="";
+  pg.forEach((p,i)=>{const on=state.tsel===p.slug;html+=tkCard(p,i,on);
+    if(on)html+=`<li class="tk-inline" style="--o-m:${i*2+1};--o-s:${Math.floor(i/2)*4+3};--o-l:${Math.floor(i/4)*8+7}"><div class="tk-inline-box" id="tk-inline" tabindex="-1"><div class="tk-inline-head"><h3>${p.title}</h3><button type="button" data-tkclose>${TK_I.x} Close details</button></div>${tkDetails(p)}</div></li>`});
+  document.getElementById("tk-grid").innerHTML=list.length?html:"";
+  document.getElementById("tk-gempty").innerHTML=list.length?"":tkEmpty();
+  document.getElementById("tk-pager").innerHTML=pages>1?`<button type="button" data-tkpage="${state.tpage-1}"${state.tpage===1?" disabled":""}>Previous</button><span aria-live="polite">Page ${state.tpage} of ${pages}</span><button type="button" data-tkpage="${state.tpage+1}"${state.tpage===pages?" disabled":""}>Next</button>`:"";
+}
+function tkAside(list){
+  const cur=list.find(p=>p.slug===state.tsel);
+  const top=!list.length?tkEmpty():cur?`<div class="tk-sel" aria-live="polite"><div class="tk-sel-top"><p>${cur.sector}</p><button type="button" data-tkclose>${TK_I.x} Close</button></div><h3>${cur.title}</h3>${tkDetails(cur)}</div>`
+    :`<div class="tk-none">${TK_PIN_ART}<h3>No Project Selected</h3><p>Choose a pin on the map or select a project from the list to view its details.</p><div class="tk-info">${TK_I.info}<span>Project details, investment, milestones and updates will appear here.</span></div></div>`;
+  const items=list.length?`<div class="tk-list-head"><h3>${TK_I.star}Projects</h3><button type="button" data-tkview="grid">View All Projects →</button></div><ul class="tk-list">${list.map(p=>`<li><button type="button" data-tksel="${p.slug}" aria-pressed="${!!cur&&cur.slug===p.slug}"><span class="tk-ico">${TK_I.bld}</span><span class="tk-li"><b>${p.title}</b><small>${esc(tkLoc(p))} · ${p.region}</small><em>${p.sector}</em></span><span class="tk-chev">${TK_I.right}</span></button></li>`).join("")}</ul>`:"";
+  document.getElementById("tk-aside").innerHTML=top+items;
+}
+function tkMarkers(list,fit){
+  if(!TK.map)return;const L=TK.L;TK.layer.clearLayers();TK.markers={};
+  list.filter(p=>p.area).forEach(p=>{
+    const m=L.marker(p.area,{title:p.title,alt:p.title,riseOnHover:true,icon:L.divIcon({className:"tk-pin",iconSize:[18,24],iconAnchor:[9,24],popupAnchor:[0,-22],html:`<svg width="18" height="24" viewBox="0 0 18 24" aria-hidden="true"><path d="M9 23S1 13 1 9a8 8 0 1 1 16 0c0 4-8 14-8 14Z" fill="${TK_COLORS[p.sector]||"#111"}" stroke="#fff" stroke-width="1.5"/><circle cx="9" cy="9" r="2.5" fill="#fff"/></svg>`})}).addTo(TK.layer);
+    m.bindPopup(`<div class="tk-pop">${p.img?`<img src="${p.img}" alt="${esc(p.alt)}">`:""}<p class="tk-pop-sec">${p.sector}</p><p class="tk-pop-t">${p.title}</p><p class="tk-pop-loc">${esc(tkLoc(p))} · ${p.region}</p><a href="/project-insights/${p.slug}" data-go="pi-${p.slug}">View Project Details →</a></div>`,{maxWidth:280,minWidth:220,autoPanPadding:[18,18]});
+    m.on("click",()=>{state.tsel=p.slug;tkAside(tkList())});
+    TK.markers[p.slug]=m});
+  if(!fit)return;
+  const pts=list.filter(p=>p.area).map(p=>p.area);
+  if(!pts.length||!state.tq.trim()&&!state.tsecs.length&&state.treg==="All")TK.map.fitBounds(TK_GA);else TK.map.fitBounds(pts,{padding:[45,45],maxZoom:9});
+}
+function tkRefresh(fit){
+  const c=document.getElementById("tk-count");if(!c)return;
+  const list=tkList(),grid=state.tview==="grid";
+  const st=(Math.min(state.tpage,Math.max(1,Math.ceil(list.length/TK_PAGE)))-1)*TK_PAGE;
+  c.innerHTML=grid&&list.length?`Showing <b>${st+1}–${Math.min(list.length,st+TK_PAGE)}</b> of ${list.length} projects`:`Showing <b>${list.length}</b> of ${INSIGHTS.length} projects`;
+  const sel=document.getElementById("tk-sec"),secs=tkSectors();
+  sel.innerHTML=`<option value="All">All Industries</option>${state.tsecs.length>1?`<option value="__multi" disabled>${state.tsecs.length} industries selected</option>`:""}${secs.map(x=>`<option value="${esc(x)}">${esc(x)}</option>`).join("")}`;
+  sel.value=state.tsecs.length>1?"__multi":state.tsecs[0]||"All";
+  document.querySelectorAll("[data-tkleg]").forEach(b=>b.setAttribute("aria-pressed",state.tsecs.includes(b.dataset.tkleg)));
+  document.querySelectorAll(".tk-views [data-tkview]").forEach(b=>b.setAttribute("aria-pressed",b.dataset.tkview===state.tview));
+  document.getElementById("tk-mapview").hidden=grid;document.getElementById("tk-gridview").hidden=!grid;
+  if(grid)tkGrid(list);else{tkAside(list);if(TK.map)TK.map.invalidateSize();tkMarkers(list,fit)}
+}
+const tkErr=msg=>{const e=document.getElementById("tk-err");if(e){e.textContent=msg;e.hidden=false}};
+function tkLeaflet(){
+  if(window.L)return Promise.resolve(window.L);if(TK.loading)return TK.loading;
+  TK.loading=new Promise((ok,bad)=>{
+    const c=document.createElement("link");c.rel="stylesheet";c.href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css";c.integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=";c.crossOrigin="";document.head.appendChild(c);
+    const s=document.createElement("script");s.src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";s.integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";s.crossOrigin="";
+    s.onload=()=>ok(window.L);s.onerror=()=>{TK.loading=null;bad()};document.head.appendChild(s)});
+  return TK.loading;
+}
+function tkMount(){
+  if(TK.map){TK.map.remove();TK.map=null}
+  if(!document.getElementById("tk-count"))return;
+  tkRefresh(false);
+  tkLeaflet().then(L=>{
+    const el=document.getElementById("tk-map");if(!el||el._leaflet_id)return;
+    TK.L=L;TK.map=L.map(el,{scrollWheelZoom:false,zoomAnimation:false,minZoom:6,maxZoom:14});
+    TK.map.attributionControl.setPrefix(false);
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,referrerPolicy:"strict-origin-when-cross-origin",attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors'})
+      .on("tileerror",()=>tkErr("Some map tiles could not load. You can still browse and filter projects below.")).addTo(TK.map);
+    TK.layer=L.layerGroup().addTo(TK.map);TK.map.fitBounds(TK_GA);
+    const ld=document.getElementById("tk-maploading");if(ld)ld.remove();
+    new ResizeObserver(()=>{if(TK.map&&TK.map.getContainer()===el)TK.map.invalidateSize()}).observe(el);
+    tkMarkers(tkList(),true);
+  }).catch(()=>tkErr("The map could not load. You can still use the project list."));
 }
 function tracker(){
   const view=tkView(),opt=(v,l,cur)=>`<option value="${esc(v)}"${v===cur?" selected":""}>${esc(l)}</option>`;
   const band=`<section class="pi-band"><div><span class="pi-band-tag">New · Project Insights</span><h2>Go inside Georgia's biggest builds.</h2><p>In-depth profiles of ${INSIGHTS.length} major Georgia projects: investment, timelines and phases, the companies behind each build, incentives and status.</p></div>
     <a class="pi-band-btn" href="/project-insights" data-go="insights">Explore Project Insights →</a></section>`;
   if(view==="guest"){
-    const peek=tkSort([...INSIGHTS],"value").slice(0,8).map(p=>tkRow(p,"annual")).join("");
+    const peek=tkSort([...INSIGHTS],"featured").slice(0,8).map((p,i)=>tkCard(p,i,false)).join("");
     return `<div class="wrap"><section class="launch">
     <span class="launch-tag">Now Live</span>
     <h1>Know what Georgia is building before anyone else.</h1>
-    <p class="launch-dek">The Georgia Project Tracker brings the state's biggest construction jobs together in one place. Find the work, see who's leading it, and follow it from proposal to completion.</p>
+    <p class="launch-dek">The Georgia Project Tracker maps the state's biggest construction jobs in one place. Find the work, see who's leading it, and follow it from proposal to completion.</p>
     <div class="launch-form launch-join"><p>Full Project Tracker access is exclusive to annual members.</p>
       <button type="button" class="launch-btn" data-plan="annual">Sign Up as an Annual Member →</button><p class="launch-status" role="status"></p>
       <p class="launch-note">$109.99/year · Limited Time Offer</p><p class="launch-note">Already a member? <a href="/sign-in" data-go="signin">Sign in</a></p></div>
   </section>
   <section class="module tk-peek-mod"><div class="mod-head"><h2>A Look Inside the Tracker</h2></div>
-    <div class="peek-wrap"><div class="table-scroll peek" inert aria-hidden="true"><table class="tk-table">${TK_HEAD}<tbody>${peek}</tbody></table></div><span class="peek-tag">Tracking ${INSIGHTS.length} major Georgia projects</span></div></section>
+    <div class="peek-wrap"><ul class="tk-grid peek" inert aria-hidden="true">${peek}</ul><span class="peek-tag">Mapping ${INSIGHTS.length} major Georgia projects</span></div></section>
   ${band}</div>`;
   }
-  const total=INSIGHTS.reduce((a,p)=>a+(p.value||0),0),building=INSIGHTS.filter(p=>tkStage(p)==="Under Construction").length;
-  const secs=PI_INDUSTRIES.filter(x=>INSIGHTS.some(p=>p.sector===x));
-  return `<div class="wrap pi-page tk-page"><header class="pi-head"><h1>Project Tracker</h1><p>Georgia's biggest construction projects in one place: who's leading each one, what it's worth and where it stands. The tracker updates as each Project Insight changes.</p></header>
-  ${view==="monthly"?`<p class="tk-note">Your monthly plan includes limited tracker access, so lead companies and values for annual-only projects are locked. <a href="/dashboard" data-go="dashboard">Switch to annual</a> to see every project in full.</p>`:""}
-  <div class="tk-stats"><div><b>${INSIGHTS.length}</b><span>Projects tracked</span></div><div><b>${tkVal(total)}</b><span>Disclosed investment</span></div><div><b>${building}</b><span>Under construction</span></div></div>
-  <div class="pi-layout"><aside class="pi-filter" aria-label="Filter projects"><h2>Filter Projects</h2>
-    <label for="tk-q">Search</label><input id="tk-q" type="search" placeholder="Project, company or county" value="${esc(state.tq)}">
-    <label for="tk-sort">Sort By</label><select id="tk-sort">${opt("value","Largest Investment",state.tsort)}${opt("new","Recently Updated",state.tsort)}${opt("az","Project Name (A–Z)",state.tsort)}</select>
-    <label for="tk-sec">Industry</label><select id="tk-sec">${opt("All","All Industries",state.tsec)}${secs.map(x=>opt(x,x,state.tsec)).join("")}</select>
-    <label for="tk-reg">Region</label><select id="tk-reg">${opt("All","All Regions",state.treg)}${REGIONS.map(r=>opt(r,r,state.treg)).join("")}</select>
-    <label for="tk-stg">Stage</label><select id="tk-stg">${opt("All","All Stages",state.tstg)}${TK_STAGES.map(x=>opt(x,x,state.tstg)).join("")}</select>
-    <button type="button" class="pi-clear" data-tkclear>Clear filters</button>
-    <p class="pi-count" id="tk-count" role="status"></p></aside>
-  <section class="tk-results"><div class="table-scroll"><table class="tk-table">${TK_HEAD}<tbody id="tk-body"></tbody></table></div></section></div></div>`;
+  const legend=tkSectors().map(x=>`<li><button type="button" data-tkleg="${esc(x)}" aria-pressed="false"><span style="background:${TK_COLORS[x]||"#111"}"></span>${esc(x)}</button></li>`).join("");
+  return `<div class="wrap tk-page">
+  <div class="tk-top"><h1>Project Tracker</h1><span class="tk-badge">${ICON_LOCK} Annual Members Only</span></div>
+  <div class="tk-intro"><p>Discover major construction projects across Georgia. Explore project locations, development details and upcoming construction milestones.</p>
+    <div class="tk-views" role="group" aria-label="Project view"><button type="button" data-tkview="map" aria-pressed="${state.tview==="map"}">${TK_I.map} Map View</button><button type="button" data-tkview="grid" aria-pressed="${state.tview==="grid"}">${TK_I.grid} Grid View</button></div></div>
+  ${view==="monthly"?`<p class="tk-note">Your monthly plan includes limited tracker access, so the owner and investment for annual-only projects are locked. <a href="/dashboard" data-go="dashboard">Switch to annual</a> to see every project in full.</p>`:""}
+  <div class="tk-bar"><div class="tk-bar-grid">
+    <label class="tk-f tk-f-q"><span>Search Projects</span><span class="tk-qwrap">${TK_I.search}<input id="tk-q" type="search" maxlength="200" placeholder="Search project, company, owner or location" value="${esc(state.tq)}"></span></label>
+    <label class="tk-f"><span>Industry</span><select id="tk-sec"></select></label>
+    <label class="tk-f"><span>Region</span><select id="tk-reg">${opt("All","All Regions",state.treg)}${REGIONS.map(r=>opt(r,r,state.treg)).join("")}</select></label>
+    <label class="tk-f"><span>Sort By</span><select id="tk-sort">${opt("featured","Featured",state.tsort)}${opt("value","Largest investment",state.tsort)}${opt("new","Recently updated",state.tsort)}${opt("az","Project name A–Z",state.tsort)}${opt("za","Project name Z–A",state.tsort)}</select></label></div>
+    <div class="tk-bar-foot"><p id="tk-count" role="status"></p><button type="button" class="tk-reset" data-tkreset>${TK_I.x} Reset Filters</button></div></div>
+  <p class="tk-err" id="tk-err" role="alert" hidden></p>
+  <div id="tk-mapview"><div class="tk-mapgrid"><div class="tk-mapbox"><div id="tk-map" aria-label="Interactive Georgia project map"></div><p class="tk-maploading" id="tk-maploading">Loading map…</p>
+    <div class="tk-legend" aria-label="Map industry legend"><ul>${legend}</ul></div></div>
+    <aside class="tk-aside" id="tk-aside" aria-label="Project details and results"></aside></div></div>
+  <div id="tk-gridview" hidden><div id="tk-gridtop" tabindex="-1"></div><ul class="tk-grid" id="tk-grid"></ul><div id="tk-gempty"></div><nav class="tk-pager" id="tk-pager" aria-label="Project pagination"></nav></div>
+  <section class="tk-help" aria-label="Help improve the Project Tracker"><div class="tk-help-card"><p class="tk-help-tag"><span>${TK_I.chat}</span>Your Feedback</p><h3>Help Us Improve the Tracker</h3><p>Spotted incorrect information? Have an idea for a new feature? Tell us how we can make the Project Tracker more useful for you.</p><a href="/contact" data-go="contact">Share Feedback →</a></div>
+    <div class="tk-help-card tk-help-dark"><p class="tk-help-tag"><span>${TK_I.hat}</span>Project Submissions</p><h3>Know of a Project We're Missing?</h3><p>Know about an upcoming development, newly awarded contract or construction milestone? Share the details and help us expand our Georgia project database.</p><a href="/contact" data-go="contact">Submit a Project →</a></div></section>
+  </div>`;
 }
-document.addEventListener("input",e=>{if(e.target.id==="tk-q"){state.tq=e.target.value;tkRows()}});
+document.addEventListener("input",e=>{if(e.target.id==="tk-q"){Object.assign(state,{tq:e.target.value,tpage:1,tsel:null});tkRefresh(true)}});
 document.addEventListener("change",e=>{
-  const k={"tk-sort":"tsort","tk-sec":"tsec","tk-reg":"treg","tk-stg":"tstg"}[e.target.id];
-  if(k){state[k]=e.target.value;tkRows()}
+  const id=e.target.id,v=e.target.value;
+  if(id==="tk-sec")state.tsecs=v==="All"?[]:[v];else if(id==="tk-reg")state.treg=v;else if(id==="tk-sort")state.tsort=v;else return;
+  Object.assign(state,{tpage:1,tsel:null});tkRefresh(id!=="tk-sort");
 });
-document.addEventListener("click",e=>{if(e.target.closest("[data-tkclear]")){Object.assign(state,{tq:"",tsort:"value",tsec:"All",treg:"All",tstg:"All"});go("tracker",true)}});
+document.addEventListener("click",e=>{
+  const t=e.target.closest("[data-tkleg],[data-tkreset],[data-tkview],[data-tksel],[data-tkclose],[data-tkcard],[data-tkpage]");if(!t)return;
+  const d=t.dataset;
+  if(d.tkleg){const s=d.tkleg;state.tsecs=state.tsecs.includes(s)?state.tsecs.filter(x=>x!==s):[...state.tsecs,s];Object.assign(state,{tpage:1,tsel:null});tkRefresh(true)}
+  else if(t.hasAttribute("data-tkreset")){if(TK.map)TK.map.closePopup();Object.assign(state,{tq:"",tsecs:[],treg:"All",tsort:"featured",tpage:1,tsel:null});const q=document.getElementById("tk-q");if(q)q.value="";const r=document.getElementById("tk-reg");if(r)r.value="All";const so=document.getElementById("tk-sort");if(so)so.value="featured";tkRefresh(true)}
+  else if(d.tkview){if(TK.map)TK.map.closePopup();Object.assign(state,{tview:d.tkview,tsel:null,tpage:1});tkRefresh(true)}
+  else if(d.tksel){state.tsel=d.tksel;tkAside(tkList());const m=TK.markers[d.tksel];if(m&&TK.map){TK.map.setView(m.getLatLng(),10);m.openPopup()}
+    const a=document.getElementById("tk-aside");if(a)a.scrollTop=0}
+  else if(t.hasAttribute("data-tkclose")){state.tsel=null;if(TK.map)TK.map.closePopup();tkRefresh(state.tview==="map")}
+  else if(d.tkcard){state.tsel=state.tsel===d.tkcard?null:d.tkcard;tkGrid(tkList());const b=document.getElementById("tk-inline");if(b){b.focus({preventScroll:true});b.scrollIntoView({block:"nearest",behavior:"smooth"})}}
+  else if(d.tkpage){Object.assign(state,{tpage:+d.tkpage,tsel:null});tkRefresh(false);const g=document.getElementById("tk-gridtop");if(g){g.focus({preventScroll:true});g.scrollIntoView({block:"start"})}}
+});
 // Project Insights: in-depth project profiles at /project-insights/<slug>, data in insights/*.js (built into /insights.js).
 const PI_BY=Object.fromEntries(INSIGHTS.map(p=>[p.slug,p]));
 const PI_PAGE_REGIONS=REGIONS;
@@ -3603,7 +3778,8 @@ function go(route,keep,nav){
   app.innerHTML=nl?newsletterPage(true):byId[route]?story(byId[route]):ind?industry(ind):pi?insightPage(pi):views[route]();
   if(route==="archives")newsRows();
   if(route==="insights")piRows();
-  if(route==="tracker"){tkRows();piMember()}
+  if(route==="tracker")piMember();
+  tkMount();
   if(pi||byId[route])piMember();
   tickCountdown();
   document.body.classList.toggle("bare",route==="signin"||route==="reset"||route==="welcome");

@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Water",
   region: "Metro Atlanta",
+  area: [34.1952, -84.0643],
   title: "Forsyth County Lake Lanier Water Intake, Forsyth County",
   company: "Forsyth County Water & Sewer Department",
   place: "Tidwell Park, 4900 Pilgrim Mill Road, Lake Lanier, to the Antioch Water Treatment Plant, Forsyth County",

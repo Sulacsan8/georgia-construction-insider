@@ -2,7 +2,7 @@
 // Free insights go out in full. Member and annual-only insights keep only the card and teaser fields;
 // the full text is served by /api/insight after a membership check.
 const TEASER_FIELDS = ["slug", "order", "access", "teaserParas", "sector", "region", "title", "company", "place",
-  "statline", "status", "stage", "value", "updated", "img", "alt", "credit", "related", "dek"];
+  "statline", "status", "stage", "value", "area", "updated", "img", "alt", "credit", "related", "dek"];
 
 export function publicView(p) {
   if (p.access === "free") return p;

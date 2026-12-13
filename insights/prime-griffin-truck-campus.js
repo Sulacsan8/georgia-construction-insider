@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Industrial",
   region: "Metro Atlanta",
+  area: [33.2468, -84.2641],
   title: "Prime Inc. Truck Campus, Griffin",
   company: "Prime Inc.",
   place: "Rehoboth, Mangham, Lindsey and Barnesville roads area, Griffin, Spalding County",

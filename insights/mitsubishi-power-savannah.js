@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "member",
   sector: "Semi-Conductor & Manufacturing",
   region: "Coastal",
+  area: [32.1159, -81.2495],
   title: "Mitsubishi Power — Savannah Machinery Works Expansion",
   company: "Mitsubishi Power Americas, Inc. (Mitsubishi Heavy Industries, Ltd.)",
   place: "Savannah Machinery Works, 1000 Pine Meadow Drive, near Pooler, Chatham County",

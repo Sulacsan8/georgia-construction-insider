@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "North Georgia",
+  area: [34.7692, -84.9702],
   title: "Core Scientific Dalton Data Center Campus",
   company: "Core Scientific; CoreWeave (customer)",
   place: "Dalton, Whitfield County",

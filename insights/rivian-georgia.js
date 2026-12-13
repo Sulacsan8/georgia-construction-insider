@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "free",
   sector: "Semi-Conductor & Manufacturing",
   region: "Metro Atlanta",
+  area: [33.6564, -83.7186],
   title: "Rivian — Georgia Manufacturing Plant",
   company: "Rivian Automotive",
   place: "Stanton Springs North, Morgan & Walton counties",

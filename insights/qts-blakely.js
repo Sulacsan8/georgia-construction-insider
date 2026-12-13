@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "South Georgia",
+  area: [31.3773, -84.9343],
   title: "QTS — Blakely Data Center Campus, Early County",
   company: "QTS Data Centers",
   place: "Blakely, Early County",

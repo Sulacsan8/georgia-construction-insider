@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Data Center",
   region: "Metro Atlanta",
+  area: [33.4487, -84.4549],
   title: "QTS Eastwood, LLC — ATL2 East Data Center Campus, Fayetteville",
   company: "QTS Eastwood, LLC",
   place: "West of Veterans Parkway, Fayetteville, Fayette County",

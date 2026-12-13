@@ -4,6 +4,7 @@ INSIGHTS.push({
   access: "member",
   sector: "Energy & Solar",
   region: "North Georgia",
+  area: [34.1271, -84.9204],
   title: "Georgia Power — Plant Bowen Combined-Cycle & Battery Expansion",
   company: "Georgia Power",
   place: "Plant Bowen, Euharlee, Bartow County",

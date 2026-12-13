@@ -5,6 +5,7 @@ INSIGHTS.push({
   teaserParas: 2,
   sector: "Healthcare",
   region: "Metro Atlanta",
+  area: [33.5871, -84.5424],
   title: "Grady Health System — Grady South Medical Campus, Union City",
   company: "Grady Health System",
   place: "Campbellton Fairburn Road, Union City, south Fulton County",
