@@ -6,7 +6,10 @@ import { metadata as metadata003, edition as edition003 } from "./_newsletter-ed
 
 import { metadata as metadata004, edition as edition004 } from "./_newsletter-edition-004.js";
 
+import { metadata as metadata005, edition as edition005 } from "./_newsletter-edition-005.js";
+
 export const editions = [
+  { metadata: metadata005, edition: edition005 },
   { metadata: metadata004, edition: edition004 },
   { metadata: metadata003, edition: edition003 },
   { metadata: metadata002, edition: edition002 },
