@@ -1,4 +1,4 @@
-import { handle, json, stripe, getUser, getMember, updateMembers, siteOrigin, HttpError } from "./_lib.js";
+import { handle, json, stripe, liveCustomer, getUser, getMember, updateMembers, siteOrigin, HttpError } from "./_lib.js";
 
 const PLANS = { monthly: "gci_monthly", annual: "gci_annual_founding" };
 const CURRENT = ["active", "trialing", "past_due", "canceling"];
@@ -37,7 +37,8 @@ export const POST = handle(async (request) => {
     throw new HttpError(409, "You already have a membership. You can manage it from your dashboard.");
   }
 
-  let customer = member.stripe_customer_id;
+  // Reuse the saved customer only if Stripe still has it; otherwise start a fresh one.
+  let customer = await liveCustomer(member.stripe_customer_id);
   if (!customer) {
     const created = await stripe("POST", "customers", {
       email: user.email,

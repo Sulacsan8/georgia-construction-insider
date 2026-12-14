@@ -65,6 +65,18 @@ export async function stripe(method, path, params) {
   return data;
 }
 
+// A member's saved Stripe customer can disappear (for example deleted after a cancellation).
+// Returns the ID only if Stripe still has that customer, otherwise null.
+export async function liveCustomer(id) {
+  if (!id) return null;
+  try {
+    const c = await stripe("GET", `customers/${encodeURIComponent(id)}`);
+    return c.deleted ? null : id;
+  } catch {
+    return null;
+  }
+}
+
 // Sends a transactional email through Resend from the site's verified domain.
 export async function sendEmail({ to, subject, html, replyTo }) {
   const res = await fetch("https://api.resend.com/emails", {
