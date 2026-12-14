@@ -2340,7 +2340,7 @@ function tracker(){
         <p class="launch-note">$109.99/year · Limited Time Offer</p><p class="launch-note">Already a member? <a href="/sign-in" data-go="signin">Sign in</a></p></div></div>
     <p class="tk-gmap-credit">Map data &copy; OpenStreetMap contributors</p></section>
   <section class="module tk-peek-mod"><div class="mod-head"><h2>A Look Inside the Tracker</h2></div>
-    <div class="peek-wrap"><ul class="tk-grid peek" inert aria-hidden="true">${peek}</ul><span class="peek-tag">Mapping ${INSIGHTS.length} major Georgia projects</span></div></section>
+    <div class="peek-wrap"><ul class="tk-grid peek" inert aria-hidden="true">${peek}</ul><span class="peek-tag">Mapping ${INSIGHTS.length} Major Georgia projects</span></div></section>
   ${band}</div>`;
   }
   const legend=tkSectors().map(x=>`<li><button type="button" data-tkleg="${esc(x)}" aria-pressed="false"><span style="background:${TK_COLORS[x]||"#111"}"></span>${esc(x)}</button></li>`).join("");
