@@ -3681,16 +3681,20 @@ async function handleReset(form){
   note.dataset.state="done";
   const sbc=await authInit;
   btn.disabled=true;
-  if(sbc&&!session&&AUTH_LINK.th){
+  const linkBad=()=>{btn.disabled=false;note.innerHTML=LINK_USED+' <a href="/sign-in" data-auth-mode="forgot">Send me a new reset link</a>.'};
+  // Always check the emailed link first, even if an older login is saved in this browser:
+  // that old login may be dead, and it is not the account being reset.
+  if(sbc&&AUTH_LINK.th){
     const {data,error}=await sbc.auth.verifyOtp({token_hash:AUTH_LINK.th,type:"recovery"});
     AUTH_LINK.th="";
-    if(!error)session=data.session;
+    if(error||!data.session){linkBad();return}
+    session=data.session;
   }
-  if(!sbc||!session){btn.disabled=false;note.innerHTML=LINK_USED+' <a href="/sign-in" data-auth-mode="forgot">Send me a new reset link</a>.';return}
+  if(!sbc||!session){linkBad();return}
   const {error}=await sbc.auth.updateUser({password:document.getElementById("rs-pass").value});
   document.getElementById("rs-pass").value="";
   btn.disabled=false;
-  if(error){note.textContent=friendly(error);return}
+  if(error){if(/session/i.test(error.message||"")){linkBad();return}note.textContent=friendly(error);return}
   state.dbMsg="Your password has been updated.";
   go("dashboard");
 }
