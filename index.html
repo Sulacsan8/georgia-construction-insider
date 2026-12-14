@@ -2300,6 +2300,7 @@ function tkSoon(){
   try{if(sessionStorage.getItem("tkSoonClosed"))return}catch(e){}
   TK.soon=setTimeout(()=>{
     if(!document.querySelector("#tk-count,#tk-gmap")||document.querySelector(".tk-soon"))return;
+    if(document.getElementById("tk-gmap")&&innerWidth<900)return;
     const a=document.createElement("aside");a.className="tk-soon";a.setAttribute("aria-label","More projects coming soon");
     a.innerHTML=`<button type="button" class="tk-soon-x" data-tksoonx aria-label="Close">${TK_I.x}</button><p class="tk-soon-tag">Coming Soon</p><h3>More Projects Coming Soon</h3><p>We add new Georgia projects to the tracker every week. Know one we're missing?</p><a href="/contact" data-go="contact">Submit a Project →</a>`;
     document.body.appendChild(a)},1500);
