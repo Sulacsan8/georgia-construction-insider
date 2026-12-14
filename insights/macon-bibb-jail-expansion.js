@@ -10,10 +10,10 @@ INSIGHTS.push({
   company: "Macon-Bibb County; Bibb County Sheriff's Office",
   place: "Bibb County Law Enforcement Center, 668 Oglethorpe Street, downtown Macon, Bibb County",
   statline: "$28.5M to $31M (county estimate) · Up to 150 new jail beds · $28M buildout permit",
-  status: "Under construction · Buildout permit issued Nov. 18, 2026 · Completion date not published",
+  status: "Under construction · Buildout permit issued Nov. 18, 2026 · Completion targeted late 2027 or early 2028",
   stage: "build",
   value: 31,
-  updated: "2026-12-04",
+  updated: "2026-12-14",
   img: "/images/macon-bibb-jail-expansion.jpg",
   alt: "Officials at the July 2026 groundbreaking for the Macon-Bibb County jail expansion",
   credit: "",
@@ -27,10 +27,12 @@ INSIGHTS.push({
     ["New beds", "Up to 150 (96 maximum security, 24 mental health)"],
     ["Funding", "Special Purpose Local Option Sales Tax"],
     ["Groundbreaking", "July 30, 2026"],
-    ["Completion", "Not disclosed"]
+    ["Completion", "End of 2027 or first quarter of 2028 (targeted)"]
   ],
   glance: [
     ["Location", "668 Oglethorpe Street, downtown Macon"],
+    ["Construction manager at risk", "Warren Associates, Inc."],
+    ["Architect", "Jericho Design Group"],
     ["Scope", "Upgrades to the existing jail and new maximum security housing pods"],
     ["Phase 1", "Higgins Building demolished, new public parking lot open"],
     ["Largest permit", "$28 million buildout permit, Nov. 18, 2026"],
@@ -39,11 +41,13 @@ INSIGHTS.push({
   ],
   timelineIntro: "Milestones from Macon-Bibb County announcements and monthly permit reports.",
   timeline: [
+    ["September 2025", "Architect hired", "The commission approves Jericho Design Group as architect for the expansion."],
     ["December 2025", "Contractor hired", "The commission approves a preconstruction contract with Warren Associates."],
     ["June 3, 2026", "First permit", "A $1 million permit is issued for phase 2 of the jail project."],
     ["July 30, 2026", "Groundbreaking", "County and sheriff's office leaders break ground on the jail addition."],
     ["Sept. 16, 2026", "Foundation permit", "A $2.1 million permit covers the slab, underslab utilities and metal building."],
-    ["Nov. 18, 2026", "Buildout permit", "A $28 million permit is issued to Warren Associates for the interior buildout."]
+    ["Nov. 18, 2026", "Buildout permit", "A $28 million permit is issued to Warren Associates for the interior buildout."],
+    ["Late 2027 or early 2028 (targeted)", "Completion", "Officials target the end of 2027 or the first quarter of 2028, depending on materials and weather."]
   ],
   sections: [
     { h: "Project overview", body: [
@@ -54,11 +58,11 @@ INSIGHTS.push({
       "The first phase is done. Crews demolished the former James F. Higgins Building on Hazel Street and built a public parking lot, which is now open. The jail addition followed, with a groundbreaking on July 30, 2026.",
       "County permit reports show three major permits at the jail this year: $1 million in June, a $2.1 million foundation and metal building package in September and a $28 million permit on Nov. 18 for the buildout and remaining interior work. The $28 million is the permit value, not a contract amount."
     ]},
-    { h: "Team", body: [
-      "Warren Associates, Inc. is the construction manager at risk. The commission approved its preconstruction contract in December 2025 with a $17,000 fee, and at that time the county said construction would take 14 to 16 months. Jericho Design Group is the architect."
+    { h: "Project team", body: [
+      "Warren Associates, Inc. is the construction manager at risk. The commission approved its preconstruction contract in December 2025 with a $17,000 fee, and at that time the county said construction would take 14 to 16 months. Jericho Design Group, a Georgia firm, is the architect; the commission approved its hiring in September 2025."
     ]},
     { h: "What to watch", body: [
-      "<ul><li>A published completion date for the jail addition.</li><li>The final guaranteed maximum price with Warren Associates.</li><li>Further permits for the remaining phase of the three phase project.</li><li>Reopening of Hawthorne Street once work ends.</li></ul>"
+      "<ul><li>Whether the jail addition stays on track for completion by early 2028.</li><li>The final guaranteed maximum price with Warren Associates.</li><li>Further permits for the remaining phase of the three phase project.</li><li>Reopening of Hawthorne Street once work ends.</li></ul>"
     ]}
   ]
 });

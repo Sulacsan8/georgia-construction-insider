@@ -13,7 +13,7 @@ INSIGHTS.push({
   status: "Under construction · Preleasing open · Completion expected June 2027",
   stage: "build",
   value: 67,
-  updated: "2026-11-29",
+  updated: "2026-12-14",
   img: "/images/290-lumpkin-athens-new-south.jpg",
   alt: "Rendering of the eight-story 290 Lumpkin building in Athens",
   credit: "",
@@ -31,6 +31,9 @@ INSIGHTS.push({
   ],
   glance: [
     ["Location", "Corner of Wray and South Lumpkin streets, Athens"],
+    ["Developer", "CCI Real Estate, with the Georgia Baptist Mission Board"],
+    ["General contractor", "New South Construction"],
+    ["Lender", "Affinius Capital"],
     ["Height", "Eight stories"],
     ["Ministry space", "Room for up to 500 people, with a lounge and offices"],
     ["Street level", "Coffeehouse, fitness center and other retail"],
@@ -54,7 +57,7 @@ INSIGHTS.push({
       "The building will hold 243 furnished apartments with 353 beds above a 356 space parking deck. CCI first described the units as one and two bedroom apartments, and its 2026 leasing materials add studios. The ministry space will hold up to 500 people, and the street level is planned for a coffeehouse, a fitness center and other retail.",
       "The roof deck covers roughly half an acre, with a garden, a pool, pickleball and basketball courts, grill stations and a large screen for game days."
     ]},
-    { h: "Team and financing", body: [
+    { h: "Project team", body: [
       "CCI Real Estate is the developer, New South Construction is the general contractor and Affinius Capital provided the $67 million construction loan, which closed in July 2025. CCI is also working on student housing at Georgia Tech in Atlanta and Georgia Southern University in Statesboro."
     ]},
     { h: "What to watch", body: [

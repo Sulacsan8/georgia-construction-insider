@@ -13,7 +13,7 @@ INSIGHTS.push({
   status: "Contract awarded Oct. 28, 2026 · Completion due Oct. 5, 2029",
   stage: "next",
   value: 22.3,
-  updated: "2026-10-28",
+  updated: "2026-12-14",
   img: "/images/robins-afb-control-tower.jpg",
   alt: "Blue U.S. Air Force sign reading Robins Air Force Base on a brick base at the installation's main gate",
   credit: "Wikimedia Commons / United States Air Force, public domain",
@@ -31,6 +31,10 @@ INSIGHTS.push({
   ],
   glance: [
     ["Location", "Robins Air Force Base, Warner Robins, Houston County"],
+    ["Owner", "U.S. Air Force"],
+    ["Contracting agency", "U.S. Army Corps of Engineers, Savannah District"],
+    ["General contractor", "Advon Corp., Tallahassee, Florida"],
+    ["Designer", "Not disclosed"],
     ["New building", "About 1,279 square meters"],
     ["Replaces", "Building 37, about 441 square meters"],
     ["Structure", "Concrete foundations, masonry ground floor, steel tower frame and control cab"],
@@ -55,6 +59,9 @@ INSIGHTS.push({
     ]},
     { h: "About the base", body: [
       "Robins Air Force Base sits next to Warner Robins and is home to the Warner Robins Air Logistics Complex, with the 78th Air Base Wing as host unit. The control tower manages traffic on the runway and in the airspace around the base."
+    ]},
+    { h: "Project team", body: [
+      "The U.S. Air Force is the owner, and the U.S. Army Corps of Engineers, Savannah District, runs the contract. Advon Corp. of Tallahassee, Florida, won the job as general contractor through a sealed bid competition set aside for small businesses. The design firm behind the bid documents has not been named publicly."
     ]},
     { h: "What to watch", body: [
       "<ul><li>The notice to proceed, which starts the 900 day performance period.</li><li>Site mobilization and soil cleanup.</li><li>A rendering of the new tower, which the Air Force has not released.</li><li>Demolition plans for Building 37.</li></ul>"

@@ -13,7 +13,7 @@ INSIGHTS.push({
   status: "Approved · Board vote Nov. 16, 2026 · Financing choice expected January 2027",
   stage: "next",
   value: 56,
-  updated: "2026-11-22",
+  updated: "2026-12-14",
   img: "/images/muscogee-double-churches-rebuild.jpg",
   alt: "Muscogee County School District Public Education Center on Macon Road in Columbus",
   credit: "",
@@ -33,7 +33,10 @@ INSIGHTS.push({
     ["Layout", "Two connected buildings, schools kept separate"],
     ["Shared spaces", "Kitchen, part of the media center, parking lot and bus loop"],
     ["Separate spaces", "Each school keeps its own cafeteria"],
-    ["Contractor", "Not disclosed"],
+    ["Architect", "spArchitect, LLC"],
+    ["Delivery method", "Construction manager at risk"],
+    ["Construction manager", "Not named publicly"],
+    ["Construction start", "Late February or early March 2027 (expected)"],
     ["Phase 2 completion", "Not disclosed"]
   ],
   timelineIntro: "Milestones from Muscogee County School Board actions.",
@@ -41,6 +44,7 @@ INSIGHTS.push({
     ["Nov. 16, 2026", "Board approval", "The school board votes unanimously to approve the $56 million project."],
     ["Dec. 2026 (expected)", "Financing options", "District leaders present financing options to the board."],
     ["Jan. 2027 (expected)", "Financing vote", "The board is expected to choose a financing option."],
+    ["Late Feb. or early March 2027 (expected)", "Construction starts", "Work on the first phase is expected to begin."],
     ["Fall 2028 (expected)", "Elementary opens", "The new elementary school is set to open on the middle school campus."]
   ],
   sections: [
@@ -50,10 +54,10 @@ INSIGHTS.push({
     ]},
     { h: "Two phases", body: [
       "The first phase is the new elementary school on the middle school site, set to open in fall 2028. The existing elementary building will then be demolished. In the second phase, that space will hold a new middle school gym and athletic field, since the current ones do not meet state requirements according to Chief Operating Officer Travis Anderson. No completion date has been given for the second phase.",
-      "Anderson told the board that handling both schools' needs in one project, instead of several smaller ones, saves taxpayers money. An architect first recommended combining the campuses two years ago."
+      "Anderson told the board that handling both schools' needs in one project, instead of several smaller ones, saves taxpayers money. An architect first recommended combining the campuses two years ago. District records list spArchitect, LLC as the architect for the Double Churches project, under a contract dated Nov. 19, 2024, and the district is delivering the work through a construction manager at risk. The district took construction manager proposals in April 2026 but has not named the firm publicly, and work on the first phase is expected to start in late February or early March 2027."
     ]},
     { h: "What to watch", body: [
-      "<ul><li>The financing options presented at the December 2026 board meeting.</li><li>The board's financing vote in January 2027.</li><li>Selection of an architect and contractor for the new elementary school.</li><li>A schedule for the second phase gym and athletic field.</li></ul>"
+      "<ul><li>The financing options presented at the December 2026 board meeting.</li><li>The board's financing vote in January 2027.</li><li>The name of the construction manager and the start of work in early 2027.</li><li>A schedule for the second phase gym and athletic field.</li></ul>"
     ]}
   ]
 });

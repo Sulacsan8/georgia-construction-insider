@@ -13,7 +13,7 @@ INSIGHTS.push({
   status: "Phase two under construction · School due for the 2027 to 2028 school year · Phase three targeted for end of 2029",
   stage: "build",
   value: 70,
-  updated: "2026-11-08",
+  updated: "2026-12-14",
   img: "/images/youth-villages-inner-harbour.jpg",
   alt: "Rendering of the Inner Harbour Learning Academy entrance at Youth Villages' Douglasville campus",
   credit: "",
@@ -30,6 +30,9 @@ INSIGHTS.push({
   ],
   glance: [
     ["Location", "4685 Dorsett Shoals Road, Douglasville, Douglas County"],
+    ["Owner", "Youth Villages"],
+    ["Architect", "Post Loyal"],
+    ["General contractor", "Not disclosed"],
     ["Campus", "1,200 acre wooded lakefront property"],
     ["Serves", "Young people ages 6 to 17"],
     ["Phase one", "17,300 sq ft administration building and a 16 bed cottage, opened 2024"],
@@ -57,8 +60,11 @@ INSIGHTS.push({
     { h: "Design and funding", body: [
       "Post Loyal is the architect, led by partner Alan Post. The new buildings are secure and largely glass, designed around nature, natural light and lake views. Youth Villages has committed $35 million nationally, the Joseph B. Whitehead Foundation has given $7 million, and Steven Tyler has raised $4.1 million for the campus's all girl cottages."
     ]},
+    { h: "Project team", body: [
+      "Youth Villages, a national nonprofit, owns the campus and is paying for the work through its Elevate campaign. Post Loyal is the architect, with partner Alan Post leading the design. The builder for the cottages and the school has not been named publicly."
+    ]},
     { h: "What to watch", body: [
-      "<ul><li>Opening of the fourth phase two cottage.</li><li>Completion of the Inner Harbour Learning Academy ahead of the 2027 to 2028 school year.</li><li>Fundraising progress toward the remaining phase two and phase three costs.</li><li>A construction start for the wellness center.</li></ul>"
+      "<ul><li>Opening of the fourth phase two cottage.</li><li>Completion of the Inner Harbour Learning Academy ahead of the 2027 to 2028 school year.</li><li>Fundraising progress toward the remaining phase two and phase three costs.</li><li>A construction start for the wellness center.</li><li>The name of the general contractor.</li></ul>"
     ]}
   ]
 });

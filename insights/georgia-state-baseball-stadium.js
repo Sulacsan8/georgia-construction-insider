@@ -13,7 +13,7 @@ INSIGHTS.push({
   status: "Final stretch of construction · Started December 2025 · Opening for spring 2027 season",
   stage: "go",
   value: 15.4,
-  updated: "2026-11-27",
+  updated: "2026-12-14",
   img: "/images/georgia-state-baseball-stadium-albion.jpg",
   alt: "Night rendering of Georgia State University's new baseball stadium with the downtown skyline",
   credit: "",
@@ -30,6 +30,7 @@ INSIGHTS.push({
   ],
   glance: [
     ["Location", "Former Turner Field parking lots, north of Center Parc Credit Union Stadium"],
+    ["General contractor", "Albion General Contractors, Sandy Springs"],
     ["Name", "Chastain Childers Field at Bill and Susan Reeves Stadium"],
     ["Features", "Turf field, expanded dugouts, batting cages, bullpens, hospitality areas"],
     ["History", "Marker for Hank Aaron's 715th home run in left field"],

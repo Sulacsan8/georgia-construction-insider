@@ -13,7 +13,7 @@ INSIGHTS.push({
   status: "Permitted · Renovation permit issued April 28, 2026 · Schedule not disclosed",
   stage: "next",
   value: 33,
-  updated: "2026-12-01",
+  updated: "2026-12-14",
   img: "/images/amazon-macon-skipper-gray.jpg",
   alt: "Gray Construction logo",
   credit: "",
@@ -50,6 +50,9 @@ INSIGHTS.push({
     { h: "What the permits cover", body: [
       "The renovation permit does not spell out its scope beyond the lighting work, and it does not explain the new distribution format. The racking permit, held by Alliance Material Handling, covers storage racks only, with no mechanical, electrical, plumbing or building changes.",
       "June permits add a $422,884 low voltage job by Comnet Communications to replace the telecom system, cameras and wireless access points, and a $182,468 job by Sync Storage Solutions to install crossover platforms."
+    ]},
+    { h: "Project team", body: [
+      "Amazon owns the building, and Gray Construction holds the main renovation permit. Alliance Material Handling holds the racking permit, Comnet Communications is replacing the telecom system and Sync Storage Solutions is installing the crossover platforms. No architect or engineer appears on the permits."
     ]},
     { h: "What to watch", body: [
       "<ul><li>Details on the new distribution format Amazon plans for the building.</li><li>A schedule or reopening date for the renovated facility.</li><li>Further trade permits at the Skipper Road address.</li></ul>"

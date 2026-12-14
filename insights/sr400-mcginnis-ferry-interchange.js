@@ -10,15 +10,15 @@ INSIGHTS.push({
   company: "Georgia Department of Transportation",
   place: "SR 400 at McGinnis Ferry Road, Alpharetta and Johns Creek area, Fulton and Forsyth counties",
   statline: "$65.7M current contract · $44.1M original award · 91.58% complete",
-  status: "Under construction · 91.58% complete per October 2026 pay report · $2.8M funds remaining",
-  stage: "build",
+  status: "Open to traffic since late June 2026 · Contract 91.58% complete per October 2026 pay report · $2.8M funds remaining",
+  stage: "go",
   value: 65.7,
-  updated: "2026-11-28",
+  updated: "2026-12-14",
   img: "/images/sr400-mcginnis-ferry-interchange.jpg",
   alt: "Map of the SR 400 and McGinnis Ferry Road interchange project",
   credit: "",
   related: ["story-sr400-mcginnis-ferry-interchange"],
-  dek: "Georgia DOT is building a new SR 400 interchange at McGinnis Ferry Road on the Fulton and Forsyth county line. C.W. Matthews Contracting Co. holds the contract, which has grown from a $44.1 million award in 2020 to $65.7 million. The October 2026 pay report shows the job 91.58% complete.",
+  dek: "Georgia DOT is building a new SR 400 interchange at McGinnis Ferry Road on the Fulton and Forsyth county line. C.W. Matthews Contracting Co. holds the contract, which has grown from a $44.1 million award in 2020 to $65.7 million. The interchange opened to traffic in late June 2026, and the October 2026 pay report shows the contract 91.58% complete as the job is closed out.",
   facts: [
     ["Owner", "Georgia Department of Transportation, District 1"],
     ["Prime contractor", "C.W. Matthews Contracting Co., Inc., Marietta"],
@@ -34,7 +34,8 @@ INSIGHTS.push({
     ["Contract growth", "$21.6 million above original award"],
     ["Pay estimate", "Number 63, dated Nov. 9, 2026"],
     ["Surety", "Federal Insurance Company"],
-    ["Work started", "Sept. 23, 2021"]
+    ["Work started", "Sept. 23, 2021"],
+    ["Opened to traffic", "Late June 2026, signed as Exit 11A"]
   ],
   timelineIntro: "Milestones from Georgia DOT contract and pay report records.",
   timeline: [
@@ -42,11 +43,12 @@ INSIGHTS.push({
     ["March 14, 2021", "Contract executed", "The construction contract is signed."],
     ["Sept. 7, 2021", "Notice to proceed", "GDOT issues notice to proceed."],
     ["Sept. 23, 2021", "Work begins", "Construction starts on the interchange."],
+    ["June 2026", "Interchange opens", "The new ramps open to traffic as Exit 11A."],
     ["Nov. 9, 2026", "Pay report", "The October pay report shows the job 91.58% complete at $65.7 million."]
   ],
   sections: [
     { h: "Project overview", body: [
-      "The Georgia Department of Transportation is adding an interchange where McGinnis Ferry Road crosses SR 400 on the Fulton and Forsyth county line, between the Alpharetta and Johns Creek office corridors and Forsyth County. The new ramps give drivers another way on and off the highway between the existing exits.",
+      "The Georgia Department of Transportation is adding an interchange where McGinnis Ferry Road crosses SR 400 on the Fulton and Forsyth county line, between the Alpharetta and Johns Creek office corridors and Forsyth County. The new ramps, signed as Exit 11A, opened to traffic in late June 2026 and give drivers another way on and off the highway between the existing exits.",
       "C.W. Matthews Contracting Co. of Marietta is the prime contractor, and GDOT District 1 oversees the work. The job is listed as GDOT project 0007526."
     ]},
     { h: "Contract value", body: [
@@ -54,7 +56,7 @@ INSIGHTS.push({
       "The same report lists $2.8 million in funds available and $711,865 payable for the period. The prior report, dated Oct. 9, showed the job 90.49% complete."
     ]},
     { h: "What to watch", body: [
-      "<ul><li>Monthly GDOT pay reports as the job moves toward 100%.</li><li>Any further change orders to the $65.7 million contract.</li><li>Opening dates for the new ramps.</li></ul>"
+      "<ul><li>Monthly GDOT pay reports as the job moves toward 100%.</li><li>Any further change orders to the $65.7 million contract.</li><li>Final acceptance and closeout of the contract by GDOT.</li></ul>"
     ]}
   ]
 });

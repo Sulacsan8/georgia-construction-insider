@@ -13,7 +13,7 @@ INSIGHTS.push({
   status: "Approved by Board of Regents · Ceremonial groundbreaking Nov. 5, 2026 · Construction expected early 2027",
   stage: "next",
   value: 22.2,
-  updated: "2026-11-07",
+  updated: "2026-12-14",
   img: "/images/columbus-state-pezold-center.jpg",
   alt: "Architectural rendering of a brick and glass building with a tall glass atrium holding a rocket model and a rooftop observatory dome, labeled Jack and JoRhee Pezold Center for Emergent Technology",
   credit: "Columbus State University",
@@ -35,7 +35,9 @@ INSIGHTS.push({
     ["Federal grants", "$4 million"],
     ["Pezold family", "$4 million for the building ($6 million total gift)"],
     ["School district SPLOST", "$2 million"],
-    ["Design features", "Glass atrium and rooftop observatory dome"]
+    ["Design features", "Glass atrium and rooftop observatory dome"],
+    ["Architect", "2WR|UG with LS3P"],
+    ["State project number", "J-445"]
   ],
   timelineIntro: "Milestones from Columbus State University announcements.",
   timeline: [
@@ -58,8 +60,12 @@ INSIGHTS.push({
       "The space science center, opened in 1996, draws nearly 40,000 visitors a year, including more than 17,000 local school district students. Robotics Engineering has grown from six students in 2019 to more than 100. The new building will include applied engineering labs and support work with defense partners such as Fort Benning.",
       "A ceremonial groundbreaking took place on Nov. 5, 2026, with construction expected to start in early 2027 and the center fully open by fall 2028."
     ]},
+    { h: "Project team", body: [
+      "Columbus State University owns the project, which the University System of Georgia manages as project J-445. The design team is 2WR|UG working with LS3P, chosen by the University System in 2025 from four finalists after nine firms applied.",
+      "A construction manager has also been sought for the job, but its name has not been made public."
+    ]},
     { h: "What to watch", body: [
-      "<ul><li>Selection of a contractor and architect of record.</li><li>The start of site work in early 2027.</li><li>Plans for the space science center's current building.</li></ul>"
+      "<ul><li>The name of the construction manager.</li><li>The start of site work in early 2027.</li><li>Plans for the space science center's current building.</li></ul>"
     ]}
   ]
 });

@@ -13,7 +13,7 @@ INSIGHTS.push({
   status: "Permit review · Application accepted by the City of Atlanta",
   stage: "next",
   value: 28.3,
-  updated: "2026-11-27",
+  updated: "2026-12-14",
   img: "/images/edgeconnex-atl02-data-hall-4.jpg",
   alt: "Aerial rendering of the EdgeConneX ATL02 data center in Atlanta",
   credit: "",
@@ -30,6 +30,9 @@ INSIGHTS.push({
   ],
   glance: [
     ["Location", "1101 Donnelly Ave SW, Atlanta"],
+    ["Owner", "EdgeConneX"],
+    ["General contractor", "Burr Computer Environments, Houston"],
+    ["Architect and engineers", "Not disclosed"],
     ["Building", "91,980 sq ft, planned for up to 14 MW"],
     ["Data halls complete", "Two"],
     ["Shells built", "Four, including the Data Hall 4 space"],
@@ -53,6 +56,9 @@ INSIGHTS.push({
     ]},
     { h: "The building and the builder", body: [
       "EdgeConneX describes ATL02 as a 91,980 square foot facility planned for up to 14 MW, with two data halls complete and four more shells built. Its two Atlanta data centers total 16 MW. Burr Computer Environments, a Houston specialist, is the general contractor of record."
+    ]},
+    { h: "Project team", body: [
+      "EdgeConneX owns the building through an Atlanta holding entity based in Herndon, Virginia. Burr Computer Environments, Inc., a Houston data center builder, is the general contractor of record and carries its Georgia work under a state general contractor license. No architect, engineer or trade partners for Data Hall 4 have been named in public records."
     ]},
     { h: "What to watch", body: [
       "<ul><li>Issue of the building permit by the City of Atlanta.</li><li>A construction start on Data Hall 4.</li><li>The power capacity of the new hall, which has not been disclosed.</li><li>Permits for the three remaining shells.</li></ul>"

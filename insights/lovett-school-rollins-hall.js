@@ -13,7 +13,7 @@ INSIGHTS.push({
   status: "Under construction · Opening expected fall 2028",
   stage: "build",
   value: 54,
-  updated: "2026-11-26",
+  updated: "2026-12-14",
   img: "/images/lovett-school-brasfield-gorrie.jpg",
   alt: "Rendering of the new Rollins Hall building at The Lovett School",
   credit: "",
@@ -35,7 +35,9 @@ INSIGHTS.push({
     ["Site", "Former Community Center, opened in 1960"],
     ["Name in permit", "Riverbank Building"],
     ["Theater addition", "13,000 sq ft with lobby, restrooms, elevator and black box theater"],
-    ["Campaign", "One Lovett Campaign"]
+    ["Campaign", "One Lovett Campaign"],
+    ["General contractor", "Brasfield & Gorrie"],
+    ["Architect", "Cooper Carry"]
   ],
   timelineIntro: "Milestones from school announcements and City of Atlanta permit records.",
   timeline: [
@@ -54,9 +56,12 @@ INSIGHTS.push({
     { h: "What the permit covers", body: [
       "The building permit, filed Feb. 23, 2026, calls the new hall the Riverbank Building and puts the work at $54 million. Beyond the new hall, it covers a renovation of the existing theater and a 13,000 square foot addition with a new lobby, restrooms, an elevator and a black box theater. The total permit area is 156,911 square feet, and a separate land development permit covers site work."
     ]},
-    { h: "Funding and builder", body: [
-      "The project is anchored by a $30 million gift from the Rollins family, announced in November 2025. It is the largest single gift in the school's history and the lead gift of the One Lovett Campaign. The building honors Rita Anne Rollins, Class of 1972.",
-      "Brasfield & Gorrie, from its Atlanta office, is the general contractor of record. Work will run through two school years on an active campus."
+    { h: "Funding", body: [
+      "The project is anchored by a $30 million gift from the Rollins family, announced in November 2025. It is the largest single gift in the school's history and the lead gift of the One Lovett Campaign. The building honors Rita Anne Rollins, Class of 1972."
+    ]},
+    { h: "Project team", body: [
+      "Cooper Carry, which drew up the school's campus plan, designed Rollins Hall. Its work on the building covers architecture, interior design, landscape architecture and signage and graphics.",
+      "Brasfield & Gorrie, working from its Atlanta office, is the general contractor of record on the city building permit. Work will run through two school years on an active campus. Engineers and trade contractors for the building have not been named publicly."
     ]},
     { h: "What to watch", body: [
       "<ul><li>Progress on the theater renovation and addition.</li><li>Trade contractor awards for the new hall.</li><li>Any change to the fall 2028 opening.</li><li>Further One Lovett Campaign gifts.</li></ul>"

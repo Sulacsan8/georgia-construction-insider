@@ -13,7 +13,7 @@ INSIGHTS.push({
   status: "Under construction · Phase I complete · Phase II due to finish in 2027",
   stage: "build",
   value: 11,
-  updated: "2026-12-11",
+  updated: "2026-12-14",
   img: "/images/wgtc-lagrange-east-campus-phase-two.jpg",
   alt: "West Georgia Technical College leaders and partners stand in a new vehicle service bay at the LaGrange East Campus Electrification and Transportation Center",
   credit: "",
@@ -30,7 +30,7 @@ INSIGHTS.push({
     ["Contractor", "Not disclosed"]
   ],
   glance: [
-    ["Location", "LaGrange East Campus, LaGrange, Troup County"],
+    ["Location", "LaGrange East Campus, 220 Fort Drive, LaGrange, Troup County"],
     ["Former use", "Troup County Vocational Technical School"],
     ["Phase I funding", "Workforce Accelerator for Manufacturing initiative"],
     ["Phase II funding", "Georgia General Assembly"],
@@ -53,7 +53,7 @@ INSIGHTS.push({
       "Together the two phases bring the state's investment in the center to $17.5 million. The college is also seeking sponsors for naming opportunities to help pay for equipment and instruction."
     ]},
     { h: "What to watch", body: [
-      "<ul><li>Progress on Building B through 2027.</li><li>Naming sponsors for the expanded center.</li><li>Enrollment in the six expanded programs once Phase II opens.</li></ul>"
+      "<ul><li>Progress on the second phase and the new Building B through 2027.</li><li>Naming sponsors for the expanded center.</li><li>Enrollment in the six expanded programs once Phase II opens.</li></ul>"
     ]}
   ]
 });

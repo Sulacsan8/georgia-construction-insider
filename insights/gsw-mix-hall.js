@@ -13,7 +13,7 @@ INSIGHTS.push({
   status: "Under construction · Broke ground Aug. 27, 2026 · Completion expected fall 2027",
   stage: "build",
   value: 20.3,
-  updated: "2026-11-25",
+  updated: "2026-12-14",
   img: "/images/gsw-mix-hall-science-building.jpg",
   alt: "Georgia Southwestern officials at the Mix Hall science building groundbreaking in Americus",
   credit: "",
@@ -31,6 +31,8 @@ INSIGHTS.push({
   ],
   glance: [
     ["Location", "Beside the Rosalynn Carter Health and Human Sciences Complex, Americus"],
+    ["Construction manager", "Allstate Construction"],
+    ["Architect", "JMA Architecture"],
     ["Use", "Labs and teaching space for biology, chemistry and other sciences"],
     ["Replaces", "Joseph C. Roney Building and the Science Building"],
     ["Also serves", "Nursing and pre engineering students"],
@@ -52,7 +54,7 @@ INSIGHTS.push({
     { h: "Funding", body: [
       "The state set aside $1.6 million for design in fiscal 2025 and $16.1 million in the fiscal 2026 budget signed on May 9, 2025. The project was among the University System of Georgia's top capital priorities that year. GSW says it is the first state funded new construction on its campus since 2013. Partners named by the university include the Mix Foundation, Phoebe Health, the City of Americus and Sumter County."
     ]},
-    { h: "Team", body: [
+    { h: "Project team", body: [
       "Allstate Construction is the construction manager and JMA Architecture is the architect. Allstate was selected by June 2025 and worked with JMA through design. GSW President Kerry Palmer has called the building the first step in the university's 10 year facilities master plan."
     ]},
     { h: "What to watch", body: [

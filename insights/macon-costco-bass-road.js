@@ -13,7 +13,7 @@ INSIGHTS.push({
   status: "Permitted · Building permit issued Nov. 24, 2026 · Retaining wall permit issued Nov. 30, 2026",
   stage: "next",
   value: 27.8,
-  updated: "2026-12-04",
+  updated: "2026-12-14",
   img: "/images/macon-costco-gray-construction-permits.jpg",
   alt: "Costco Wholesale logo",
   credit: "",
@@ -26,12 +26,15 @@ INSIGHTS.push({
     ["Retaining wall permit", "$3.9 million, issued Nov. 30, 2026"],
     ["Size", "180,000 sq ft, one story"],
     ["Public financing", "Up to $30 million in revenue bonds"],
-    ["Jobs", "At least 175, potentially nearly 300"]
+    ["Jobs", "At least 175, potentially nearly 300"],
+    ["Opening", "Summer 2027 (target)"]
   ],
   glance: [
     ["Location", "1990 Bass Road, near New Forsyth Road and Wesleyan Drive"],
     ["Building", "Fully sprinklered mercantile building with fire alarm"],
-    ["Fuel station", "Freestanding with canopy, separate permit to come"],
+    ["Site", "Nearly 28 acres at 1990 Bass Road and 5384 New Forsyth Road"],
+    ["Fuel station", "Freestanding with canopy and 32 pumps, separate permit to come"],
+    ["Traffic engineer", "Atlantic Traffic & Design Engineers"],
     ["Retaining walls", "Four"],
     ["Bond issuer", "Macon-Bibb County Industrial Authority"],
     ["Road work", "New Forsyth Road, Bass Road, Wesleyan Drive and Riverside Drive"]
@@ -52,8 +55,11 @@ INSIGHTS.push({
       "On Oct. 20, 2026, the Macon-Bibb County Commission asked the Macon-Bibb County Industrial Authority to issue up to $30 million in revenue bonds, mostly for site preparation and road work. Planned upgrades include new signals, turn lanes and deceleration lanes on New Forsyth Road, Bass Road, Wesleyan Drive and Riverside Drive.",
       "The county says the bonds will be repaid from Costco's payment in lieu of taxes and the store's sales tax revenue. Costco has guaranteed at least 175 full time jobs, with the potential for nearly 300."
     ]},
+    { h: "Project team", body: [
+      "Gray Construction is the contractor on both county permits. Atlantic Traffic & Design Engineers served as the traffic consultant when the plan went before local planners in June 2026, when the store was expected to open in summer 2027."
+    ]},
     { h: "What to watch", body: [
-      "<ul><li>The separate permit for the fuel station.</li><li>Issue of the industrial authority's revenue bonds.</li><li>Start of road and intersection work around the site.</li><li>An opening date for the store.</li></ul>"
+      "<ul><li>The separate permit for the fuel station.</li><li>Issue of the industrial authority's revenue bonds.</li><li>Start of road and intersection work around the site.</li><li>Confirmation of the summer 2027 opening target.</li></ul>"
     ]}
   ]
 });
