@@ -570,7 +570,20 @@ nav.main>a:hover,nav.main summary:hover{color:#cc050d}
 .tk-help-card h3{margin:16px 0 0;font-size:20px}.tk-help-card>p:not(.tk-help-tag){margin:12px 0 24px;font-size:14px;line-height:1.6;color:#555}
 .tk-help-card a{margin-top:auto;display:block;text-align:center;background:#cc050d;color:#fff!important;border-radius:8px;padding:12px 16px;font-size:14px;font-weight:700;text-decoration:none}.tk-help-card a:hover{background:#a8040b}
 .tk-help-dark{background:#000;color:#fff}.tk-help-dark .tk-help-tag{color:rgba(255,255,255,.7)}.tk-help-dark .tk-help-tag span{background:rgba(255,255,255,.12);color:#fff}.tk-help-dark h3{color:#fff}.tk-help-card.tk-help-dark>p:not(.tk-help-tag){color:rgba(255,255,255,.8)}
-.tk-peek-mod{margin-top:28px}.tk-peek-mod .tk-grid{padding:4px}
+.tk-peek-mod{margin-top:28px}
+.tk-lockmap-mod{margin-top:28px}.tk-lockmap{position:relative;overflow:hidden;border:1px solid #e3e3e3;border-radius:12px;background:#eef0f2}
+.tk-gmap{height:520px;filter:blur(4px);transform:scale(1.03);pointer-events:none;user-select:none;z-index:0}
+.tk-lock-card{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);z-index:2;width:min(420px,calc(100% - 32px));background:#fff;border-radius:16px;box-shadow:0 12px 40px rgba(0,0,0,.25);padding:28px 26px 22px;text-align:center}
+.tk-lock-ico{display:inline-flex;border-radius:99px;background:#fdeaea;color:#cc050d;padding:12px}.tk-lock-ico svg{width:20px;height:20px}
+.tk-lock-card h3{margin:12px 0 0;font-size:26px;line-height:1.15}.tk-lock-card>p{margin:10px 0 0;font-size:15px;line-height:1.5;color:#555}.tk-lock-card .launch-status{margin:8px 0 0;font-size:14px}
+.tk-gmap-credit{margin:6px 2px 0;font-size:11px;color:#888}
+.tk-soon{position:fixed;right:20px;bottom:20px;z-index:1000;width:min(330px,calc(100vw - 40px));background:#000;color:#fff;border-radius:14px;box-shadow:0 12px 36px rgba(0,0,0,.3);padding:20px 20px 18px;animation:tkSoonIn .35s ease-out}
+.tk-soon-tag{margin:0;font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#ff4d52}.tk-soon h3{margin:6px 28px 0 0;font-size:20px;line-height:1.2;color:#fff}.tk-soon>p:not(.tk-soon-tag){margin:8px 0 14px;font-size:14px;line-height:1.5;color:rgba(255,255,255,.82)}
+.tk-soon a{display:block;text-align:center;background:#cc050d;color:#fff!important;border-radius:8px;padding:11px 14px;font-size:14px;font-weight:700;text-decoration:none}.tk-soon a:hover{background:#a8040b}
+.tk-soon-x{position:absolute;top:12px;right:12px;display:flex;border:0;background:rgba(255,255,255,.12);color:#fff;border-radius:99px;padding:6px;cursor:pointer}.tk-soon-x svg{width:14px;height:14px}
+@keyframes tkSoonIn{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+@media (max-width:639px){.tk-gmap{height:420px}.tk-lock-card{padding:22px 18px 18px}.tk-lock-card h3{font-size:22px}.tk-soon{right:12px;bottom:12px;width:calc(100vw - 24px)}}
+@media (prefers-reduced-motion:reduce){.tk-soon{animation:none}}.tk-peek-mod .tk-grid{padding:4px}
 @media (min-width:640px) and (max-width:899px){.tk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.tk-inline{order:var(--o-s)}}
 @media (min-width:900px){.tk-inline{order:var(--o-l)}}
 @media (max-width:1023px){.tk-bar-grid{grid-template-columns:1fr 1fr 1fr}.tk-f-q{grid-column:1/-1}.tk-mapgrid{grid-template-columns:minmax(0,1fr)}#tk-map{height:440px}.tk-aside{height:auto;overflow:visible}}
@@ -2272,8 +2285,28 @@ function tkLeaflet(){
     s.onload=()=>ok(window.L);s.onerror=()=>{TK.loading=null;bad()};document.head.appendChild(s)});
   return TK.loading;
 }
+function tkGuestMap(el){
+  tkLeaflet().then(L=>{
+    if(!document.contains(el)||el._leaflet_id)return;
+    TK.map=L.map(el,{attributionControl:false,zoomControl:false,dragging:false,scrollWheelZoom:false,doubleClickZoom:false,boxZoom:false,keyboard:false,touchZoom:false,zoomSnap:0.25});
+    L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png",{maxZoom:19,referrerPolicy:"strict-origin-when-cross-origin"}).addTo(TK.map);
+    TK.map.fitBounds(TK_GA);
+    INSIGHTS.filter(p=>p.area).forEach(p=>L.circleMarker(p.area,{radius:7,color:"#fff",weight:2,fillColor:TK_COLORS[p.sector]||"#111",fillOpacity:1,interactive:false}).addTo(TK.map));
+  }).catch(()=>{});
+}
+function tkSoon(){
+  document.querySelectorAll(".tk-soon").forEach(x=>x.remove());clearTimeout(TK.soon);
+  try{if(sessionStorage.getItem("tkSoonClosed"))return}catch(e){}
+  TK.soon=setTimeout(()=>{
+    if(!document.querySelector("#tk-count,#tk-gmap")||document.querySelector(".tk-soon"))return;
+    const a=document.createElement("aside");a.className="tk-soon";a.setAttribute("aria-label","More projects coming soon");
+    a.innerHTML=`<button type="button" class="tk-soon-x" data-tksoonx aria-label="Close">${TK_I.x}</button><p class="tk-soon-tag">Coming Soon</p><h3>More Projects Coming Soon</h3><p>We add new Georgia projects to the tracker every week. Know one we're missing?</p><a href="/contact" data-go="contact">Submit a Project →</a>`;
+    document.body.appendChild(a)},1500);
+}
 function tkMount(){
   if(TK.map){TK.map.remove();TK.map=null}
+  tkSoon();
+  const g=document.getElementById("tk-gmap");if(g){tkGuestMap(g);return}
   if(!document.getElementById("tk-count"))return;
   tkRefresh(false);
   tkLeaflet().then(L=>{
@@ -2302,6 +2335,11 @@ function tracker(){
       <button type="button" class="launch-btn" data-plan="annual">Sign Up as an Annual Member →</button><p class="launch-status" role="status"></p>
       <p class="launch-note">$109.99/year · Limited Time Offer</p><p class="launch-note">Already a member? <a href="/sign-in" data-go="signin">Sign in</a></p></div>
   </section>
+  <section class="module tk-lockmap-mod"><div class="mod-head"><h2>Explore the Project Map</h2></div>
+    <div class="tk-lockmap"><div id="tk-gmap" class="tk-gmap" aria-hidden="true"></div>
+      <div class="tk-lock-card"><span class="tk-lock-ico">${ICON_LOCK}</span><h3>Access 50+ Georgia Projects</h3><p>Unlock the full map with every project's location, owner, investment, stage and timeline.</p>
+        <button type="button" class="launch-btn" data-plan="annual">Unlock the Project Map →</button><p class="launch-status" role="status"></p></div></div>
+    <p class="tk-gmap-credit">Map data &copy; OpenStreetMap contributors</p></section>
   <section class="module tk-peek-mod"><div class="mod-head"><h2>A Look Inside the Tracker</h2></div>
     <div class="peek-wrap"><ul class="tk-grid peek" inert aria-hidden="true">${peek}</ul><span class="peek-tag">Mapping ${INSIGHTS.length} major Georgia projects</span></div></section>
   ${band}</div>`;
@@ -2327,6 +2365,7 @@ function tracker(){
     <div class="tk-help-card tk-help-dark"><p class="tk-help-tag"><span>${TK_I.hat}</span>Project Submissions</p><h3>Know of a Project We're Missing?</h3><p>Know about an upcoming development, newly awarded contract or construction milestone? Share the details and help us expand our Georgia project database.</p><a href="/contact" data-go="contact">Submit a Project →</a></div></section>
   </div>`;
 }
+document.addEventListener("click",e=>{if(e.target.closest("[data-tksoonx]")){try{sessionStorage.setItem("tkSoonClosed","1")}catch(x){}document.querySelectorAll(".tk-soon").forEach(x=>x.remove())}else if(e.target.closest(".tk-soon a"))document.querySelectorAll(".tk-soon").forEach(x=>x.remove())});
 document.addEventListener("input",e=>{if(e.target.id==="tk-q"){Object.assign(state,{tq:e.target.value,tpage:1,tsel:null});tkRefresh(true)}});
 document.addEventListener("change",e=>{
   const id=e.target.id,v=e.target.value;
