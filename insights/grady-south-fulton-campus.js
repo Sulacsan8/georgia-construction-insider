@@ -9,7 +9,7 @@ INSIGHTS.push({
   title: "Grady Health System — Grady South Medical Campus, Union City",
   company: "Grady Health System",
   place: "Campbellton Fairburn Road, Union City, south Fulton County",
-  statline: "$1.5B at build-out · $550M hospital construction budget · 200 beds · 10 stories",
+  statline: "$1.5B at build out · $550M hospital construction budget · 200 beds · 10 stories",
   status: "Construction manager proposals due Jan. 13, 2027 · hospital site work targeted Nov. 2027",
   stage: "plan",
   value: 1500,
